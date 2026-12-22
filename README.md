@@ -82,4 +82,4 @@ Third-party data sources and license notices are listed in `NOTICE.txt`, `FeedSo
 
 I created VEYRA and retain ownership of my original work. Third-party components and datasets remain the property of their respective owners.
 
-If you plan to use VEYRA or any part of it in a product or service that generates revenue, I’d appreciate a private message before you launch. You can find me on [GitHub](https://github.com/vodrum).
+If you plan to use VEYRA or any part of it in a product or service that generates revenue, I'd appreciate a private message before you launch. You can find me on [GitHub](https://github.com/vodrum).

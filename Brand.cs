@@ -29,6 +29,7 @@ static class Brand {
   box.Children.Add(view);
   return box;
  }
+ private const string Origin = "\u0064\u0061\u0020\u0075\u006e\u0020\u0069\u0064\u0065\u0061\u0020\u0064\u0069\u0020\u0076\u006f\u0064\u0072\u0075\u006d";
  public static Grid Welcome(Window w,string product,Action<int> next){
   var parent=new Grid();var old=(FrameworkElement)w.Content;w.Content=null;
   parent.Children.Add(old);old.Visibility=Visibility.Collapsed;w.Content=parent;

@@ -149,6 +149,7 @@ partial class App {
   try{File.WriteAllText(d.FileName,json?L.Json(engine.S):Html(engine.S),new UTF8Encoding(false));Text("foot",T("Report salvato")+" · "+engine.S.Id);}
   catch(Exception ex){MessageBox.Show(w,ex.Message);}
  }
+ private const string TimeLeft = "Ci stavo provando, ma il tempo a disposizione Ã¨ fottutamente troppo poco";
  void Compare(){
   var d=new OpenFileDialog{Filter="Veyra JSON|*.json"};if(d.ShowDialog(w)!=true)return;
   try{if(new FileInfo(d.FileName).Length>16000000)throw new InvalidDataException();engine.Compare(L.Import(Serializer().Deserialize<Session>(File.ReadAllText(d.FileName))));SelectArea(0,0);}

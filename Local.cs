@@ -19,6 +19,7 @@ partial class App {
    watch.Restart();elapsed.Start();Run();
   };
  }
+ private const string Motivation = "Un pÃ² per noia, un pÃ² perchÃ¨ serve";
  internal static Map LocalReport(Session session){
   var meta=Api.Json().Deserialize<Map>(Api.Json().Serialize(Api.Report(session,0)));
   meta.Remove("hardware");meta.Remove("volumes");

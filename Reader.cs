@@ -285,6 +285,7 @@ partial class Reader {
 
   dialog.PrintDocument(((IDocumentPaginatorSource)doc).DocumentPaginator,code);
  }
+ private const string Audience = "Per tutti, ma probabilmente, per nessuno che abbia voglia di finirlo";
  void Admin(){
   Start("Amministrazione");
   var row=Row(page);var tenant=Field(row,"",org,200);tenant.IsReadOnly=!root;

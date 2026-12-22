@@ -1,0 +1,23 @@
+VEYRA • IOC 2026.12.21 • offline snapshot
+319 SHA-256 from the LOLDrivers contributors (Apache-2.0)
+https://github.com/magicsword-io/LOLDrivers/blob/main/detections/hashes/samples_malicious.sha256
+Git blob 688eb78ece8fc8040bc9e8af8ddc4927ef61e03e
+Changes made by VEYRA: category code added, combined with another source. Original hashes unchanged. The license text is embedded as LICENSE-LOLDrivers.txt.
+
+78 SHA-256 from Palo Alto Networks Unit 42
+Blitz Malware: A Tale of Game Cheats and Code Repositories
+https://unit42.paloaltonetworks.com/blitz-malware-2025/
+Published file hashes only. NER 15, ELY 41, DL 12, BOT 2, XMR 1, OLD 7.
+No association with or endorsement of this application by these sources.
+
+Additional file indicators, published SHA-256 values only
+ThreatLocker · Powercat (3)
+https://www.threatlocker.com/blog/powercat-malware-campaign-fake-game-cheats-deliver-infostealer-targeting-discord-roblox-and-crypto-wallets
+Huntress · REVSTEALER (5)
+https://www.huntress.com/blog/gta-vi-malware-3
+Check Point Research · Ghost Network (8)
+https://research.checkpoint.com/2025/youtube-ghost-network/
+Triage 241010-vc8wvawcna · 3 SHA-256 (archive, DLL, EXE) · https://tria.ge/241010-vc8wvawcna/static1
+Sample labels only. No verification of authorship.
+VEYRA 3.2 · Sample metadata: https://tria.ge/250405-dg7e5sytax/static1 (1 SHA-256, no attribution).
+Community indicator references: https://github.com/D3compiler/fivem-custom-detections/tree/7d150243b5eec153ef255619933813d10374fc58/ (hydro-v4/strings.json and real7lab/strings.json). Original YARA rules, no imported code, no affiliation with commercial scanners.

@@ -1,0 +1,20 @@
+c56f83f54e6ad7fcdd060592ebb8d794cfb9c1ba955f97028cfc6d69d30fea32|CA1|Ambani|https://clubhouseac.com/research/ambani-fivem-detection|2026-12-22|UNVERIFIED|page
+48d0a3f845d7df80666b32a676126d9e4b0ad5cb286e532d155a38eb36276727|CA2|Kazo|https://clubhouseac.com/research/kazo-fivem-detection|2026-12-22|UNVERIFIED|page
+b21c2afe99160f24b403962b7b15b191b785c2a4b5c38f49a5cbd74bcfd0415c|CA3|MW-Privat|https://clubhouseac.com/research/mwprivat-fivem-detection|2026-12-22|UNVERIFIED|page
+cc6cbfaed2bb4b124c32d71d2c581a5e70c91fcd2c7b039526e54dc89855129a|CA4|Aorist|https://clubhouseac.com/research/aorist-fivem-detection|2026-12-22|UNVERIFIED|page
+01a27b1ce601280792941524b4b108330eb2ffe3e0a0151e3ba44257c3585476|CA5|Seryx|https://clubhouseac.com/research/seryx-fivem-detection|2026-12-22|UNVERIFIED|page
+ac3cd1db891bef64832bc7bb3e52767754b9a3d470d0564b5f9828ced5967eaa|CA6|Skript.gg|https://clubhouseac.com/research/skriptgg-fivem-detection|2026-12-22|UNVERIFIED|page
+49c275cb04134afc50816121930786b2d7843f055c13baf52626caae4c79c321|CA7|FiveM External|https://clubhouseac.com/research/fivem-external-cheat-detection|2026-12-22|UNVERIFIED|page
+67d49298255a2a1bd44cbcea4d6a7fa99ae9f08459e613bb7db3122fb355b4f9|CA8|Susano|https://clubhouseac.com/research/susano-fivem-detection|2026-12-22|UNVERIFIED|index
+2bebd0687e7f0c941a7eeefc27cba39520ae631e16b21b61179d1f989c212cfb|CA9|TZ Project|https://clubhouseac.com/research/tzproject-fivem-detection|2026-12-22|UNVERIFIED|index
+01066036116668a6142ed373b0aaa0290c1e8cab9bd2b610f1d844b26607b9f5|CA10|Red Engine|https://clubhouseac.com/research/redengine-fivem-detection|2026-12-22|UNVERIFIED|index
+841757e9118e0c09c3693c7d60e142535d576b558ae373d8d808501f2b3d59c9|CA11|Aqua TriggerBot|https://clubhouseac.com/research/aqua-triggerbot-detection|2026-12-22|UNVERIFIED|index
+65922561c8304fadf5d01c50ca7375f9b2b8afbd2aebac4202657b930d214558|CA12|Susano Setup|https://clubhouseac.com/research/susano-setup-exe|2026-12-22|UNVERIFIED|index
+e0669f468852c41db8d60323777b3226fcaf3ac64b9d07e35955de834ab2d2a0|CA13|TZX|https://clubhouseac.com/research/tzx-fivem-detection|2026-12-22|UNVERIFIED|page
+abc43e9dd40572b1bf1164fb9007bce0c47b5364eaa900fd3cb129e5bad178cb|CA14|Unicore|https://clubhouseac.com/research/unicore-fivem-detection|2026-12-22|UNVERIFIED|index
+01939a2b6ac191c4afb03884c0e6f172c2332c4e4bf4f516718b585541dd31c4|CA15|Flyside|https://clubhouseac.com/research/flyside-fivem-detection|2026-12-22|UNVERIFIED|index
+cd88aa1dd8b4f59c5dfaaf47d0622de698d7b507cc182d34a8cd2282129d815c|CA16|Susano DLL|https://clubhouseac.com/research/susano-setup-exe|2026-12-22|UNVERIFIED|page
+0aeba1809df1792d36861b70120c2ec5d79aeb978c1c11eb71610b9752557bfb|CA17|Susano driver|https://clubhouseac.com/research/susano-setup-exe|2026-12-22|UNVERIFIED|page
+4c43f0b310b960623002a60d53f5462fc8595b95c0004adae3118f5edfecea8f|CA18|Susano Setup 1|https://clubhouseac.com/research/susano-setup-exe|2026-12-22|UNVERIFIED|page
+e7a51618ad0ad0b7bf1b8f9f1d11cd04b793cb200bfb4065f3ad6b9f9acfeb47|CA19|FiveM · AnyDesk impersonation|https://clubhouseac.com/research/anydesk-fivem-detection|2026-12-22|UNVERIFIED|page
+053a3b01c168f63315fba931bcca2f3cbd690ba7fefd092beea7bed805bdd569|CA20|realaim|https://clubhouseac.com/research/realaim-fivem-cheat|2026-12-22|UNVERIFIED|page

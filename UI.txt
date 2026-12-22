@@ -1,0 +1,293 @@
+Scansione FiveM|Análisis de FiveM|FiveM scan|Analyse FiveM
+In attesa di invito|Esperando invitación|Waiting for invitation|Invitation en attente
+Invito dello staff|Invitación del equipo|Staff invitation|Invitation de l’équipe
+Incolla l’invito dello staff. Per includere il gioco scegli la cartella o il processo FiveM.|Pega la invitación. Para incluir el juego, elige la carpeta o el proceso de FiveM.|Paste the staff invitation. To include the game, choose the FiveM folder or process.|Collez l’invitation. Pour inclure le jeu, sélectionnez le dossier ou le processus FiveM.
+Incolla il link completo nel campo accanto al pulsante di avvio. Conferma il destinatario prima di procedere.|Pega el enlace completo junto al botón de inicio y confirma el destinatario.|Paste the full link next to the start button and confirm the recipient.|Collez le lien complet à côté du bouton de démarrage et confirmez le destinataire.
+Dati del report|Datos del informe|Report data|Données du rapport
+Condividi il codice|Comparte el código|Share the code|Partagez le code
+Dopo il caricamento copia il codice per lo staff. I dettagli sono disponibili nel Reader.|Después del envío, copia el código para el equipo. Detalles en Reader.|After upload, copy the code for staff. Details are available in Reader.|Après l’envoi, copiez le code pour l’équipe. Les détails sont disponibles dans Reader.
+Avvia scansione|Iniciar análisis|Start scan|Lancer l’analyse
+Test mouse|Prueba de ratón|Mouse test|Test souris
+Cartella di gioco|Carpeta del juego|Game folder|Dossier du jeu
+Scegli processo|Elegir proceso|Choose process|Choisir un processus
+Prima di iniziare|Antes de empezar|Before you start|Avant de commencer
+Sessione standard|Sesión estándar|Standard session|Session standard
+Sessione amministratore|Sesión de administrador|Administrator session|Session administrateur
+Guida e riservatezza|Ayuda y privacidad|Help and privacy|Aide et confidentialité
+Scegli file|Elegir archivos|Choose files|Choisir des fichiers
+Opzioni|Opciones|Options|Options
+Azzera|Restablecer|Reset|Réinitialiser
+Autorizzi la scansione e l’invio dei dati tecnici indicati a questa organizzazione?|¿Autorizas el análisis y el envío de los datos técnicos indicados a esta organización?|Allow the scan and upload of the listed technical data to this organisation?|Autorisez-vous l’analyse et l’envoi des données techniques indiquées à cette organisation ?
+Conservazione in giorni|Retención en días|Retention in days|Conservation en jours
+Eliminare il report in attesa?|¿Eliminar el informe pendiente?|Discard pending report?|Supprimer le rapport en attente ?
+Connessione…|Conectando…|Connecting…|Connexion…
+Invito scaduto|Invitación caducada|Invitation expired|Invitation expirée
+Analisi in corso…|Analizando…|Scanning…|Analyse en cours…
+Annulla|Cancelar|Cancel|Annuler
+Nuova sessione|Nueva sesión|New session|Nouvelle session
+Invio report…|Enviando informe…|Uploading report…|Envoi du rapport…
+Report archiviato|Informe guardado|Report stored|Rapport enregistré
+Condividi il codice con lo staff.|Comparte el código con el equipo.|Share the code with staff.|Partagez le code avec l’équipe.
+Copia codice|Copiar código|Copy code|Copier le code
+Copiato|Copiado|Copied|Copié
+Riprova|Reintentar|Retry|Réessayer
+Invio non confermato|Envío sin confirmar|Upload unconfirmed|Envoi non confirmé
+Mantieni aperta la finestra per riprovare. La copia temporanea scade con l’invito.|Mantén abierta la ventana para reintentar. La copia caduca con la invitación.|Keep this window open to retry. The temporary copy expires with the invitation.|Gardez la fenêtre ouverte pour réessayer. La copie expire avec l’invitation.
+Accesso o invito scaduto. Verifica le credenziali.|Acceso o invitación caducados. Revisa las credenciales.|Access or invitation expired. Check credentials.|Accès ou invitation expirés. Vérifiez vos identifiants.
+Operazione non autorizzata|Operación no autorizada|Access denied|Accès refusé
+Report non disponibile|Informe no disponible|Report unavailable|Rapport indisponible
+Attendi un minuto e riprova|Espera un minuto y vuelve a intentarlo|Wait a minute and try again|Réessayez dans une minute
+Dati già registrati|Datos ya registrados|Already registered|Déjà enregistré
+Report troppo grande|Informe demasiado grande|Report too large|Rapport trop volumineux
+Verifica i dati inseriti|Revisa los datos|Check your input|Vérifiez les données
+Connessione non riuscita. Verifica rete e HTTPS.|Error de conexión. Revisa la red y HTTPS.|Connection failed. Check network and HTTPS.|Échec de connexion. Vérifiez le réseau et HTTPS.
+Dashboard|Panel|Dashboard|Tableau de bord
+Ricerca report|Buscar informe|Find report|Rechercher un rapport
+Storico|Historial|History|Historique
+Detection|Detecciones|Detections|Détections
+Database cheat|Catálogo de trampas|Cheat database|Catalogue de triche
+Impostazioni|Configuración|Settings|Paramètres
+Account|Cuenta|Account|Compte
+Amministrazione|Administración|Administration|Administration
+Esci|Cerrar sesión|Sign out|Déconnexion
+Cambia password|Cambiar contraseña|Change password|Modifier le mot de passe
+Accesso operatori|Acceso del personal|Staff sign-in|Accès opérateur
+Password|Contraseña|Password|Mot de passe
+Nuova password|Nueva contraseña|New password|Nouveau mot de passe
+Nuova password · primo accesso|Nueva contraseña · primer acceso|New password · first login|Nouveau mot de passe · première connexion
+Minimo 12 caratteri|Mínimo 12 caracteres|At least 12 characters|12 caractères minimum
+Accedi|Entrar|Sign in|Connexion
+Apri report|Abrir informe|Open report|Ouvrir le rapport
+Nuova scansione|Nuevo análisis|New scan|Nouvelle analyse
+Invia l’invito al giocatore tramite un canale privato. Scade dopo un’ora.|Envía la invitación en privado. Caduca en una hora.|Send the invitation privately. It expires in one hour.|Envoyez l’invitation en privé. Elle expire après une heure.
+Genera invito|Crear invitación|Create invitation|Créer une invitation
+Copia|Copiar|Copy|Copier
+Scansioni|Análisis|Scans|Analyses
+Consultazioni|Consultas|Viewed reports|Consultations
+Scadenza|Caducidad|Expiry|Expiration
+Pubblica JSON|Publicar JSON|Publish JSON|Publier JSON
+Sessione valida · Integrità verificata|Sesión válida · Integridad verificada|Session valid · Integrity checked|Session valide · Intégrité vérifiée
+voci disponibili|entradas disponibles|available entries|entrées disponibles
+Dati dichiarati dal client. Nessun verdetto automatico.|Datos del cliente. Sin veredicto automático.|Client-reported data. No automatic verdict.|Données du client. Aucun verdict automatique.
+Tutte le aree|Todas las áreas|All sections|Toutes les sections
+Tutti|Todos|All|Tous
+Avvio|Inicio|Start|Début
+Revisione|Revisión|Review|Révision
+Decisione e motivazione|Decisión y motivo|Decision and rationale|Décision et justification
+Aggiungi nota|Añadir nota|Add note|Ajouter une note
+Elimina|Eliminar|Delete|Supprimer
+Salva organizzazione|Guardar organización|Save organisation|Enregistrer l’organisation
+Crea|Crear|Create|Créer
+Modifica|Editar|Edit|Modifier
+Sospendi|Suspender|Suspend|Suspendre
+Riattiva|Reactivar|Reactivate|Réactiver
+Revoca sessioni|Revocar sesiones|Revoke sessions|Révoquer les sessions
+Recupero|Recuperación|Recovery|Récupération
+Cerca|Buscar|Search|Rechercher
+Incolla invito|Pegar invitación|Paste invitation|Coller l’invitation
+Annulla scansione|Cancelar análisis|Cancel scan|Annuler l’analyse
+Nessun processo|Sin proceso|No process|Aucun processus
+Importa regole|Importar reglas|Import rules|Importer les règles
+Importa SHA-256|Importar SHA-256|Import SHA-256|Importer SHA-256
+Riferimento|Referencia|Reference|Référence
+Eccezioni locali|Excepciones locales|Local exceptions|Exceptions locales
+Scansione annullata. Dati parziali scartati.|Análisis cancelado. Datos parciales descartados.|Scan cancelled. Partial data discarded.|Analyse annulée. Données partielles supprimées.
+Salta test|Omitir prueba|Skip test|Ignorer le test
+Sposta il mouse dentro la finestra|Mueve el ratón dentro de la ventana|Move the mouse inside the window|Déplacez la souris dans la fenêtre
+Confronta|Comparar|Compare|Comparer
+Inserisci il codice di una scansione precedente dello stesso PC.|Escribe el código de un análisis anterior del mismo equipo.|Enter an earlier scan code from the same PC.|Saisissez le code d’une analyse précédente du même PC.
+Perché è qui|Por qué aparece|Why this appears|Pourquoi ce résultat
+Controllo saltato, limite tecnico o errore.|Control omitido, límite técnico o error.|Skipped check, technical limit or error.|Contrôle ignoré, limite technique ou erreur.
+Corrispondenza SHA-256. Possibile archivio o campione inattivo. Uso non dimostrato.|Coincidencia SHA-256. Posible archivo o muestra inactiva. Uso no demostrado.|SHA-256 match. Possibly an archive or dormant sample. Use is unproven.|Correspondance SHA-256. Archive ou échantillon inactif possible. Utilisation non démontrée.
+Controllo locale delle firme FiveM sui file scelti e dei percorsi video attivi.|Análisis local de firmas FiveM en archivos elegidos y rutas de vídeo activas.|Local check of FiveM signatures in selected files and active display paths.|Analyse locale des signatures FiveM des fichiers choisis et des chemins vidéo actifs.
+La scansione cerca FiveM e GTA, esamina i moduli su disco, le periferiche e i file eseguibili e archivi in Download, Desktop e Temp. Per queste tre cartelle invia solo conteggi e riscontri.|Se buscan FiveM y GTA, módulos en disco, dispositivos, ejecutables y archivos comprimidos en Descargas, Escritorio y Temp. De esas carpetas solo se envían recuentos y coincidencias.|Checks FiveM, GTA, modules on disk, devices and executable files and archives in Downloads, Desktop and Temp. Only totals and matches are sent for these three folders.|Recherche de FiveM et GTA, modules sur disque, périphériques, exécutables et archives dans Téléchargements, Bureau et Temp. Seuls les totaux et correspondances de ces dossiers sont envoyés.
+Copertura automatica|Cobertura automática|Automatic coverage|Couverture automatique
+Automatico · FiveM, file, DMA e monitor|Automático · FiveM, archivos, DMA y pantallas|Automatic · FiveM, files, DMA and displays|Automatique · FiveM, fichiers, DMA et écrans
+Incolla l’invito e avvia. Il gioco, i processi e i file vengono individuati automaticamente.|Pega la invitación e inicia. El juego, los procesos y los archivos se detectan automáticamente.|Paste the invitation and start. Game, processes and files are found automatically.|Collez l’invitation et démarrez. Le jeu, les processus et les fichiers sont détectés automatiquement.
+Le selezioni aggiungono controlli alla scansione automatica. Le regole YARA personali si applicano ai file aggiunti.|Las selecciones añaden controles. YARA personalizado se aplica a archivos añadidos.|Selections add checks. Custom YARA applies to extra files.|Les sélections ajoutent des contrôles. Les règles YARA personnelles concernent les fichiers ajoutés.
+Cosa verificare|Qué verificar|What to check|À vérifier
+Criterio|Criterio|Criterion|Critère
+Automatico|Automático|Automatic|Automatique
+Copertura|Cobertura|Coverage|Couverture
+Tutte le unità locali e USB accessibili. Analisi di eseguibili, librerie, driver e impronte degli archivi. Documenti personali esclusi. Invio di riscontri, copertura, eventi tecnici, dati RAM aggregati, monitor, identificativi di modello e posizioni PCIe, criteri DMA e impronte di driver in elenco.|Todas las unidades locales y USB accesibles. Se analizan ejecutables, bibliotecas, controladores y hashes de archivos comprimidos. Se excluyen los documentos personales. Se envían hallazgos, cobertura, eventos técnicos, RAM agregada, monitores, modelos y posiciones PCIe, políticas DMA y hashes de controladores del catálogo.|All accessible local and USB drives. Checks executables, libraries, drivers and archive hashes. Personal documents are excluded. Uploads findings, coverage, technical events, aggregate RAM data, monitors, PCIe models and locations, DMA policies and listed driver hashes.|Tous les disques locaux et USB accessibles. Analyse des exécutables, bibliothèques, pilotes et empreintes des archives. Documents personnels exclus. Envoi des résultats, couverture, événements techniques, RAM agrégée, écrans, modèles et emplacements PCIe, stratégies DMA et empreintes des pilotes répertoriés.
+Il report include versione Windows, orari e anomalie tecniche. Solo i file segnalati possono avere nome e impronta nel report. Nessun contenuto dei file.|El informe incluye la versión de Windows, horarios y anomalías. Solo incluye nombres y hashes de archivos señalados, sin contenido.|Includes Windows version, times and anomalies. Only flagged files can include names and hashes. No file contents.|Version de Windows, horaires et anomalies. Seuls les fichiers signalés peuvent inclure nom et empreinte. Aucun contenu de fichier.
+Segnalazioni|Alertas|Findings|Signalements
+I file senza riscontri restano sul PC.|Los archivos sin coincidencias se quedan en el PC.|Unflagged files stay on the PC.|Les fichiers non signalés restent sur le PC.
+Nessun riscontro in questa vista. Controlla Copertura per limiti ed esclusioni.|Sin resultados. Consulta la cobertura para ver límites y exclusiones.|No findings in this view. See Coverage for limits and exclusions.|Aucun résultat dans cette vue. Consultez la couverture pour les limites et exclusions.
+Analisi locale|Análisis local|Local analysis|Analyse locale
+Chiudi report|Cerrar informe|Close report|Fermer le rapport
+Autorizzi la scansione locale delle unità accessibili, dei processi di gioco e degli eventi tecnici di Windows?|¿Autorizas el análisis local de unidades accesibles, procesos del juego y eventos técnicos de Windows?|Allow a local scan of accessible drives, game processes and technical Windows events?|Autorisez-vous l’analyse locale des lecteurs accessibles, des processus du jeu et des événements techniques Windows ?
+Eseguibili, librerie, driver e impronte degli archivi su dischi locali e USB. Documenti personali esclusi.|Ejecutables, bibliotecas, controladores y huellas de archivos comprimidos en unidades locales y USB. Se excluyen documentos personales.|Executables, libraries, drivers and archive hashes on local and USB drives. Personal documents excluded.|Exécutables, bibliothèques, pilotes et empreintes des archives sur disques locaux et USB. Documents personnels exclus.
+Processi di gioco, eventi tecnici, driver e configurazione dei monitor. Le anomalie hardware richiedono verifica.|Procesos del juego, eventos técnicos, controladores y monitores. Las anomalías de hardware requieren revisión.|Game processes, technical events, drivers and display settings. Hardware anomalies require review.|Processus de jeu, événements techniques, pilotes et écrans. Les anomalies matérielles doivent être vérifiées.
+Da verificare|Por verificar|Needs review|À vérifier
+Impronta presente nel database.|Huella en la base de datos.|Hash found in database.|Empreinte dans la base.
+Intestazione MZ, testo FiveM e stringhe della regola nello stesso file.|Cabecera MZ, FiveM y cadenas de la regla en el mismo archivo.|MZ header, FiveM and rule strings in the same file.|En-tête MZ, FiveM et chaînes de la règle dans le même fichier.
+Conteggi del controllo, senza nomi dei file esclusi.|Totales sin nombres de archivos excluidos.|Check totals without excluded file names.|Totaux sans noms des fichiers exclus.
+Un campione su disco può appartenere a un archivio di ricerca.|La muestra puede ser de investigación.|A disk sample may be part of a research collection.|Un échantillon peut provenir d’une collection de recherche.
+Le stringhe rilevate possono comparire anche in strumenti di analisi.|Las cadenas pueden aparecer en herramientas de análisis.|Analysis tools may contain the same strings.|Des outils d’analyse peuvent contenir ces chaînes.
+Dock, adattatori o cambi di porta possono creare più istanze dello stesso monitor.|Bases, adaptadores y cambios de puerto pueden duplicar monitores.|Docks, adapters or port changes may duplicate monitor entries.|Stations, adaptateurs et changements de port peuvent créer des doublons.
+Un dispositivo legittimo o una reinstallazione possono produrre questi eventi.|Un dispositivo legítimo o una reinstalación pueden generar estos eventos.|Legitimate hardware or reinstallation can cause these events.|Du matériel légitime ou une réinstallation peuvent produire ces événements.
+La presenza di un file o di un evento non dimostra l’uso di cheat.|Un archivo o evento no demuestra el uso de trampas.|A file or event alone does not prove cheating.|Un fichier ou événement seul ne prouve pas une triche.
+Verifica periferiche collegate, cambi di porta e orari degli eventi.|Comprueba los dispositivos, los cambios de puerto y las horas.|Check devices, port changes and event times.|Vérifiez les périphériques, les ports et les horaires.
+Controlla origine, firma del produttore e riscontri indipendenti prima di decidere.|Verifica origen, firma y pruebas independientes.|Check origin, publisher signature and independent evidence.|Vérifiez la provenance, la signature et les preuves indépendantes.
+Windows conserva lo storico delle configurazioni dei monitor.|Windows guarda el historial de monitores.|Windows retains display configuration history.|Windows conserve l’historique des écrans.
+L’evento 411 segnala un problema di avvio della periferica.|El evento 411 indica un error de inicio del dispositivo.|Event 411 indicates a device start problem.|L’événement 411 indique un problème de démarrage du périphérique.
+Stato PCI e proprietà del driver riportati da Windows.|Estado PCI y propiedades del controlador según Windows.|PCI status and driver properties reported by Windows.|État PCI et propriétés du pilote selon Windows.
+Controllo dei driver e degli eventi di integrità di Windows.|Controladores y eventos de integridad de Windows.|Windows driver and integrity event check.|Pilotes et événements d’intégrité Windows.
+Controllo di avvio, TPM e firmware tramite Windows.|Inicio, TPM y firmware mediante Windows.|Boot, TPM and firmware check via Windows.|Démarrage, TPM et micrologiciel via Windows.
+Riscontro tecnico da verificare.|Hallazgo técnico por verificar.|Technical finding requiring review.|Résultat technique à vérifier.
+Disponibile|Disponible|Available|Disponible
+Compatibile|Compatible|Compatible|Compatible
+Proprietà assente|Propiedad ausente|Property absent|Propriété absente
+Dato non leggibile|Dato ilegible|Unreadable value|Valeur illisible
+RAM di sistema e del gioco, modelli PCIe e criteri DMA. Nessun contenuto della memoria.|RAM del sistema y del juego, modelos PCIe y políticas DMA. Sin contenido de memoria.|System and game RAM usage, PCIe models and DMA policies. No memory contents.|Utilisation RAM du système et du jeu, modèles PCIe et stratégies DMA. Aucun contenu mémoire.
+Misure locali al momento della scansione. Nessun contenuto della memoria viene acquisito.|Medidas locales durante el análisis. No se captura el contenido de memoria.|Local readings at scan time. No memory contents are captured.|Mesures locales au moment de l’analyse. Aucun contenu mémoire enregistré.
+Il working set include pagine condivise. I byte privati indicano memoria impegnata.|El conjunto residente incluye páginas compartidas. Los bytes privados indican memoria comprometida.|The working set includes shared pages. Private bytes represent committed private memory.|La mémoire résidente inclut des pages partagées. Les octets privés indiquent la mémoire privée engagée.
+Un fuser trasparente può non essere visibile a Windows.|Un fuser transparente puede ser invisible para Windows.|A transparent fuser may be invisible to Windows.|Un fuser transparent peut être invisible pour Windows.
+Stato delle protezioni esposto da Windows.|Estado de protección según Windows.|Protection status reported by Windows.|État des protections indiqué par Windows.
+2 indica compatibilità, 1 esclusione, 0 o proprietà assente nessuna direttiva. Il traffico DMA non è osservato.|2 indica compatibilidad, 1 exclusión, 0 o propiedad ausente sin directiva. No se observa el tráfico DMA.|2 means compatible, 1 opted out, 0 or absent means no directive. DMA traffic is not monitored.|2 indique une compatibilité, 1 une exclusion, 0 ou propriété absente aucune directive. Trafic DMA non observé.
+Confronta PCIe|Comparar PCIe|Compare PCIe|Comparer PCIe
+Modelli PCIe sullo stesso PC. Prima → ora. Nessuna attribuzione automatica.|Modelos PCIe del mismo equipo. Antes → ahora. Sin atribución automática.|PCIe models on the same PC. Before → now. No automatic attribution.|Modèles PCIe du même PC. Avant → maintenant. Aucune attribution automatique.
+Nessuna variazione nei conteggi PCIe.|Recuentos PCIe sin cambios.|PCIe counts unchanged.|Nombre de périphériques PCIe inchangé.
+Confronto non disponibile. Serve un JSON locale con inventario PCIe completo.|Se requiere un JSON local con inventario PCIe completo.|A local JSON file with a complete PCIe inventory is required.|Fichier JSON local avec inventaire PCIe complet requis.
+Percorso video attivo senza monitor presente in SetupAPI. Le due fonti non coincidono.|Ruta activa sin monitor presente en SetupAPI. Las fuentes difieren.|Active display path without a present SetupAPI monitor. Sources disagree.|Chemin actif sans écran présent dans SetupAPI. Les sources divergent.
+Evidenze|Evidencias|Evidence|Éléments
+Impronte distinte|Huellas distintas|Unique hashes|Empreintes distinctes
+Voci senza impronta|Entradas sin huella|Entries without a hash|Entrées sans empreinte
+File occupati|Archivos en uso|Files in use|Fichiers utilisés
+Percorsi lunghi|Rutas largas|Long paths|Chemins longs
+Non più presenti|Ya no disponibles|No longer present|Éléments disparus
+Altri errori|Otros errores|Other errors|Autres erreurs
+Accesso negato|Acceso denegado|Access denied|Accès refusé
+Un errore può riguardare un’intera cartella. I file sopra 128 MiB restano verificabili tramite impronta.|Un error puede afectar a toda una carpeta. Se comprueba la huella de archivos mayores de 128 MiB.|One error can affect a whole folder. Hash checks still apply above 128 MiB.|Une erreur peut concerner un dossier entier. Les empreintes restent vérifiables au-delà de 128 Mio.
+Controllo facoltativo non eseguito.|Comprobación opcional omitida.|Optional check skipped.|Contrôle facultatif ignoré.
+Gioco non rilevato. Ripetere con FiveM aperto per verificare i moduli.|Juego no detectado. Repite con FiveM abierto para verificar los módulos.|Game not detected. Run again with FiveM open to check modules.|Jeu non détecté. Relancez avec FiveM ouvert pour vérifier les modules.
+Errore hardware corretto. Verificare driver e collegamenti. L’evento non identifica una scheda DMA.|Error corregido. Verifica conexiones y controladores. No identifica una tarjeta DMA.|Corrected hardware error. Check drivers and connections. This event does not identify a DMA card.|Erreur corrigée. Vérifiez pilotes et connexions. Cet événement ne permet pas d’identifier une carte DMA.
+Configurazione di avvio segnalata da Windows. Non dimostra l’esecuzione di un cheat.|Configuración de inicio indicada por Windows. No demuestra el uso de trampas.|Boot configuration reported by Windows. This does not prove cheating.|Configuration de démarrage signalée par Windows. Ceci ne prouve pas une triche.
+Il dato riguarda la protezione all’avvio. Non identifica periferiche o trasferimenti.|La protección de arranque no identifica dispositivos ni transferencias.|Boot protection does not identify devices or transfers.|La protection au démarrage n’identifie ni périphériques ni transferts.
+Controllare l’orario e la firma del componente indicato. Un evento storico non prova un caricamento attuale.|Comprueba hora y firma. Un evento pasado no demuestra una carga actual.|Check the timestamp and signature. A past event does not prove a component is currently loaded.|Vérifiez l’heure et la signature. Un événement passé ne prouve pas un chargement actuel.
+Ultima occorrenza per gruppo di eventi, in ora locale.|Última aparición por grupo en hora local.|Last occurrence per event group in local time.|Dernière occurrence par groupe en heure locale.
+Nessun evento databile tra le segnalazioni.|Sin eventos fechados.|No dated events found.|Aucun événement daté.
+Le righe con SHA-256 identico sono raggruppate. Più regole sullo stesso contenuto non provano l’utilizzo.|Se agrupan entradas con el mismo SHA-256. Varias reglas no demuestran el uso.|Entries with the same SHA-256 are grouped. Multiple rules matching the same content do not prove use.|Les entrées de même SHA-256 sont regroupées. Plusieurs règles ne prouvent pas une utilisation.
+Le revisioni restano separate. Esporta JSON prima di chiudere per conservarle.|Las revisiones se guardan por separado. Exporta JSON antes de cerrar.|Reviews remain separate. Export JSON before closing to keep them.|Les avis restent distincts. Exportez le JSON avant de fermer.
+Revisioni|Revisiones|Reviews|Avis
+Motivazione|Motivo|Reason|Motif
+Da approfondire|Investigar|Further review|À approfondir
+Falso positivo|Falso positivo|False positive|Faux positif
+Riscontro pertinente|Hallazgo relevante|Relevant finding|Élément pertinent
+Salva revisione|Guardar revisión|Save review|Enregistrer
+Inserisci una motivazione di almeno quattro caratteri.|Indica un motivo de al menos cuatro caracteres.|Enter a reason of at least four characters.|Saisissez un motif d’au moins quatre caractères.
+Revisione registrata in memoria.|Revisión guardada en memoria.|Review saved in memory.|Avis enregistré en mémoire.
+Chiudere senza esportare le revisioni in JSON|Cerrar sin exportar las revisiones en JSON|Close without exporting reviews to JSON|Fermer sans exporter les avis en JSON
+Driver nel registro, eventi tecnici recenti e cronologia di Sysmon e Defender fino a 30 giorni.|Controladores del registro, eventos recientes y hasta 30 días de Sysmon y Defender.|Registered drivers, recent technical events and up to 30 days of Sysmon and Defender history.|Pilotes enregistrés, événements récents et jusqu’à 30 jours de journaux Sysmon et Defender.
+Eventi|Eventos|Events|Événements
+Registro|Registro|Registry|Registre
+Campione segnalato da una sola fonte. L’attribuzione richiede verifica.|Muestra de una fuente. Verifica la atribución.|Single-source sample. Attribution requires review.|Échantillon issu d’une seule source. Attribution à vérifier.
+Il percorso configurato per un driver coincide con un file segnalato sul disco.|La ruta del controlador coincide con un archivo señalado.|The configured driver path matches a flagged file on disk.|Le chemin du pilote correspond à un fichier signalé.
+Verificare il produttore. Una configurazione non prova il caricamento.|Verifica el proveedor. La configuración no demuestra la carga.|Check the publisher. Configuration does not prove loading.|Vérifiez l’éditeur. La configuration ne prouve pas le chargement.
+SHA-256 registrato da Sysmon e presente nel database.|SHA-256 de Sysmon en la base de datos.|Sysmon logged a SHA-256 in the database.|SHA-256 de Sysmon présent dans la base.
+Confrontare ora, tipo di evento e origine del campione.|Comprueba hora, evento y origen.|Check time, event type and sample origin.|Vérifiez heure, événement et origine.
+Defender ha segnalato un file con un nome presente nelle regole FiveM.|Defender detectó un nombre de las reglas FiveM.|Defender reported a filename matching a FiveM rule.|Defender a signalé un nom correspondant à une règle FiveM.
+Il nome può essere riutilizzato. La rilevazione non prova esecuzione o rimozione.|El nombre puede repetirse. No demuestra ejecución ni eliminación.|Names may be reused. Detection does not prove execution or removal.|Un nom peut être réutilisé. Aucune preuve d’exécution ou de suppression.
+Anche un guasto o un driver difettoso può causare questo arresto.|Un fallo de hardware o controlador también puede causar este bloqueo.|A hardware or driver fault can also cause this crash.|Une défaillance matérielle ou du pilote peut aussi causer cet arrêt.
+Confronto per modello PCIe. La porta può servire più dispositivi.|Comparación por modelo PCIe. Un puerto puede servir a varios dispositivos.|PCIe model comparison. A port can serve multiple devices.|Comparaison par modèle PCIe. Un port peut desservir plusieurs périphériques.
+Il collegamento è quello di oggi. Verificare se la configurazione è cambiata dopo l’evento.|Conexión actual. Comprueba cambios desde el evento.|Current connection. Check for changes since the event.|Connexion actuelle. Vérifiez les changements depuis l’événement.
+Percorsi distinti|Rutas distintas|Distinct paths|Chemins distincts
+Assenti o esclusi|Ausentes o excluidos|Missing or excluded|Absents ou exclus
+Collegamenti PCIe attuali|Conexiones PCIe actuales|Current PCIe connections|Connexions PCIe actuelles
+Avvio processo|Inicio de proceso|Process creation|Démarrage du processus
+Caricamento driver|Carga de controlador|Driver loaded|Chargement du pilote
+Modulo caricato nel gioco|Módulo cargado en el juego|Module loaded in game|Module chargé dans le jeu
+Registro eventi non disponibile.|Registro no disponible.|Event log unavailable.|Journal indisponible.
+Salva riferimento PCIe|Guardar referencia PCIe|Save PCIe baseline|Enregistrer la référence PCIe
+Posizione non disponibile|Ubicación no disponible|Location unavailable|Emplacement indisponible
+Posizioni assenti o ambigue|Ubicaciones ausentes o ambiguas|Missing or ambiguous locations|Emplacements absents ou ambigus
+Riferimento precedente alla 3.8. Confronto limitato al numero di dispositivi per modello.|Referencia anterior a 3.8. Solo se comparan cantidades por modelo.|Pre-3.8 baseline. Only counts per model can be compared.|Référence antérieure à 3.8. Seuls les nombres par modèle sont comparés.
+Le posizioni sono percorsi logici Windows. Driver, firmware e modifiche hardware possono cambiarli.|Son rutas lógicas de Windows. Los controladores, el firmware y el hardware pueden cambiarlas.|These are Windows location paths. Drivers, firmware and hardware changes can affect them.|Les emplacements sont des chemins logiques Windows. Les pilotes, le micrologiciel et le matériel peuvent les modifier.
+Nessuna variazione nei dati confrontabili.|Sin cambios en los datos comparables.|No changes in comparable data.|Aucun changement des données comparables.
+PnP su 30 giorni per istanza presente. 400 configurazione, 410 avvio, 411 errore di avvio, 420 rimozione. Il registro può essere parziale.|PnP en 30 días por instancia presente. 400 configuración, 410 inicio, 411 fallo de inicio, 420 retirada. El registro puede estar incompleto.|30 days of PnP events per present instance. 400 configuration, 410 start, 411 start failure, 420 removal. The log may be incomplete.|PnP sur 30 jours par instance présente. 400 configuration, 410 démarrage, 411 échec, 420 retrait. Le journal peut être incomplet.
+Inventario PCIe incompleto.|Inventario PCIe incompleto.|Incomplete PCIe inventory.|Inventaire PCIe incomplet.
+Modelli in catalogo|Modelos del catálogo|Catalogued models|Modèles du catalogue
+Istanze confrontate|Instancias comparadas|Instances checked|Instances comparées
+Corrispondenze|Coincidencias|Matches|Correspondances
+File di servizio driver attivo|Archivo de servicio de controlador activo|Active driver service file|Fichier de service de pilote actif
+Controllare la versione e gli aggiornamenti del produttore.|Revisa la versión y las actualizaciones del fabricante.|Check the version and vendor updates.|Vérifiez la version et les mises à jour du fabricant.
+File di servizi attivi confrontati|Archivos de servicios activos comparados|Active service files checked|Fichiers des services actifs comparés
+Compatibilità dichiarata con driver FPGA. Le schede di sviluppo legittime possono avere gli stessi codici.|Compatibilidad declarada con controladores FPGA. Las placas de desarrollo legítimas pueden tener los mismos códigos.|Reported IDs match FPGA driver tables. Legitimate development boards may share these IDs.|Identifiants présents dans les tables de pilotes FPGA. Des cartes de développement légitimes peuvent porter les mêmes codes.
+Driver vulnerabili censiti da LOLDrivers. Verificare gli aggiornamenti. Nessuna prova di abuso.|Controladores vulnerables registrados por LOLDrivers. Comprueba las actualizaciones. No implica abuso.|Vulnerable drivers listed by LOLDrivers. Check for updates. No evidence of misuse.|Pilotes vulnérables recensés par LOLDrivers. Vérifiez les mises à jour. Aucun abus démontré.
+Il catalogo dei driver vulnerabili è separato dagli indicatori di malware.|Los controladores vulnerables se catalogan por separado.|Vulnerable drivers are catalogued separately from malware indicators.|Les pilotes vulnérables sont répertoriés séparément des indicateurs de logiciels malveillants.
+Controllo dei nomi dei file CaptainDMA e delle intestazioni .bit. Per questi indizi si registrano solo modello, tipo e unità.|Se revisan nombres de archivos CaptainDMA y cabeceras .bit. Solo se registran modelo, tipo y unidad para estos indicios.|Checks CaptainDMA filenames and .bit headers. Only model, type and drive are recorded for these clues.|Contrôle des noms CaptainDMA et des en-têtes .bit. Seuls le modèle, le type et le lecteur sont consignés pour ces indices.
+Nome CaptainDMA e chip Artix-7 dichiarato nel campo b del file .bit.|Nombre CaptainDMA y chip Artix-7 en el campo b del archivo .bit.|CaptainDMA filename and Artix-7 chip declared in field b of the .bit file.|Nom CaptainDMA et puce Artix-7 déclarée dans le champ b du fichier .bit.
+Nome del file compatibile con CaptainDMA e modello indicato. Contenuto non verificato.|Nombre compatible con CaptainDMA y el modelo indicado. Contenido sin verificar.|Filename matches CaptainDMA and the specified model. Contents unverified.|Nom compatible avec CaptainDMA et le modèle indiqué. Contenu non vérifié.
+Possibile progetto di laboratorio o copia inattiva. Non prova hardware collegato o firmware installato.|Posible proyecto de laboratorio o copia inactiva. No demuestra conexión ni instalación.|May be a lab project or an unused copy. Does not establish connected hardware or installed firmware.|Projet de laboratoire ou copie inactive possible. Ne prouve ni connexion ni installation.
+Verifica origine del file e inventario PCIe separatamente.|Comprueba el origen del archivo y el inventario PCIe por separado.|Check file origin and PCIe inventory separately.|Vérifier séparément la provenance du fichier et l’inventaire PCIe.
+DMA Live · 60 secondi. Il report include collegamenti PCIe, associazione di rete, conteggi eventi e campioni della GPU NVIDIA, se disponibili.|DMA Live · 60 segundos. Se incluyen enlaces PCIe, asociación de red, recuentos de eventos y muestras de la GPU NVIDIA si están disponibles.|DMA Live · 60 seconds. The report includes PCIe links, network adapter association, event counts and NVIDIA GPU samples when available.|DMA Live · 60 secondes. Le rapport inclut les liaisons PCIe, l’association réseau, les nombres d’événements et les mesures du GPU NVIDIA si disponibles.
+Il traffico della scheda DMA non è misurabile. I campioni NVIDIA riguardano solo la GPU 0.|No se mide el tráfico de la tarjeta DMA. Las muestras NVIDIA solo corresponden a GPU 0.|DMA card traffic cannot be measured. NVIDIA samples only describe GPU 0.|Le trafic de la carte DMA n’est pas mesurable. Les mesures NVIDIA concernent uniquement le GPU 0.
+PCIe ogni 5 s. * indica un cambio di istanze o stato PnP. Un trattino indica un campione mancante. I conteggi eventi non provano uso di cheat.|PCIe cada 5 s. * indica cambios de instancia o estado PnP. Un guion indica una muestra ausente. Los eventos no demuestran trampas.|PCIe every 5 s. * indicates instance or PnP status changes. A dash means a missing sample. Event counts do not prove cheating.|PCIe toutes les 5 s. * indique un changement d’instance ou d’état PnP. Un tiret indique une mesure absente. Les événements ne prouvent pas la triche.
+Collegamenti ogni 5 secondi|Enlaces cada 5 segundos|Links every 5 seconds|Liaisons toutes les 5 secondes
+x1 indica una corsia. La velocità del collegamento non misura il traffico. Anche periferiche comuni usano x1.|x1 indica un carril. La velocidad del enlace no mide el tráfico. También se usa en dispositivos comunes.|x1 means one lane. Link speed does not measure traffic. Common devices also use x1.|x1 indique une voie. La vitesse de liaison ne mesure pas le trafic. Les périphériques courants utilisent aussi x1.
+Rete fisica|Red física|Physical network|Réseau physique
+Nessuna associazione di rete|Sin asociación de red|No network match|Aucune association réseau
+x1 stabile senza associazione di rete. Controllare la posizione fisica. Modello non identificato.|x1 estable sin asociación de red. Compruebe la posición física. Modelo sin identificar.|Stable x1 without a network match. Check physical placement. Model unidentified.|x1 stable sans association réseau. Vérifier la position physique. Modèle non identifié.
+Analisi degli eseguibili negli ZIP e dello storico PCIe, incluse date di installazione.|Análisis de ejecutables en ZIP e historial PCIe con fechas de instalación.|Checks ZIP executables and PCIe history including installation dates.|Analyse des exécutables ZIP et de l’historique PCIe avec dates d’installation.
+Stesso percorso PCIe con modello e classe differenti. Prima istanza assente, seconda presente. Date di prima installazione UTC.|Misma ruta PCIe con modelo y clase distintos. Primera instancia ausente, segunda presente. Primera instalación en UTC.|Same PCIe path with different model and class. First instance absent, second present. First installation times in UTC.|Même chemin PCIe avec modèle et classe différents. Première instance absente, deuxième présente. Dates de première installation UTC.
+Sostituzione hardware, aggiornamento BIOS o nuova enumerazione. Il percorso non identifica la stessa scheda fisica.|Sustitución, actualización BIOS o nueva enumeración. La ruta no identifica la misma tarjeta física.|Replacement, BIOS update or re-enumeration. The path does not identify a physical card.|Remplacement, mise à jour BIOS ou nouvelle énumération. Le chemin ne suffit pas à identifier la carte.
+Confrontare con un inventario noto. Nessuna prova del modello, di trasferimenti DMA o di cheating.|Comparar con un inventario conocido. No prueba modelo, DMA ni trampas.|Compare to known inventory. No proof of model, DMA transfers or cheating.|Comparer à un inventaire connu. Ne prouve ni le modèle, ni les transferts DMA, ni la triche.
+SHA-256 di un file tecnico dentro uno ZIP. I nomi interni e il percorso non sono raccolti.|SHA-256 de un archivo técnico en ZIP. No se guardan nombres ni rutas.|SHA-256 of a technical file inside a ZIP. Internal names and paths are omitted.|SHA-256 d’un fichier technique dans un ZIP. Noms internes et chemins exclus.
+Una copia archiviata non dimostra estrazione o utilizzo.|Una copia archivada no demuestra extracción ni uso.|An archived copy does not prove extraction or use.|Une copie archivée ne démontre ni extraction ni utilisation.
+Controllo dei nomi di processi, file Prefetch e RPF ed eventi 4688. Nessuna riga di comando.|Nombres de procesos, archivos Prefetch y RPF y eventos 4688. Sin líneas de comandos.|Process names, Prefetch and RPF filenames and events 4688. No command lines.|Noms des processus, fichiers Prefetch et RPF et événements 4688. Aucune ligne de commande.
+Creazione di un processo con nome riconosciuto.|Creación de proceso con nombre reconocido.|Process creation with a recognized name.|Création de processus avec nom reconnu.
+Nome EXE riconosciuto nel nome di un file Prefetch. Nessuna data di esecuzione dedotta.|Nombre EXE en Prefetch sin inferir fecha de ejecución.|EXE name in a Prefetch filename. No execution time inferred.|Nom EXE dans un nom de fichier Prefetch. Aucune date déduite.
+Nome riconosciuto tra i processi attivi.|Nombre reconocido entre procesos activos.|Name recognized among running processes.|Nom reconnu parmi les processus actifs.
+Il nome può essere riutilizzato. Più osservazioni dello stesso nome non verificano il contenuto.|Un nombre repetido no verifica el contenido.|Repeated names do not verify contents.|Des noms répétés ne vérifient pas le contenu.
+Verifica autorizzazioni e disponibilità del registro. Nessun esito negativo deducibile.|Verifique permisos y disponibilidad del registro. No se puede descartar actividad.|Check permissions and log availability. Activity cannot be ruled out.|Vérifier les droits et la disponibilité du journal. Impossible d’exclure une activité.
+Priorità|Prioridad|Priority|Priorité
+Confronto locale di percorsi dei processi, servizi driver e storico PnP fino a 90 giorni. Nel report solo correlazioni e conteggi.|Comparación local de rutas de procesos, servicios de controladores e historial PnP de hasta 90 días. Solo correlaciones y recuentos en el informe.|Local comparison of process paths, driver services and up to 90 days of PnP history. Reports include associations and counts only.|Comparaison locale des chemins de processus, services pilotes et historique PnP sur 90 jours. Seuls les rapprochements et totaux sont inclus.
+A assente, B presente. Conteggi di configurazione, avvio, errore e rimozione in 90 giorni, per istanza.|A ausente, B presente. Configuraciones, inicios, errores y retiradas por instancia en 90 días.|A absent, B present. Configuration, start, error and removal counts by instance over 90 days.|A absente, B présente. Configurations, démarrages, erreurs et suppressions par instance sur 90 jours.
+Percorso driver configurato in un profilo utente o in una cartella temporanea. PCI ACTIVE indica una periferica presente, non un driver in esecuzione.|Controlador configurado en perfil de usuario o carpeta temporal. PCI ACTIVE indica dispositivo presente, no ejecución.|Driver path in a user profile or temporary folder. PCI ACTIVE means device present, not driver running.|Pilote configuré dans un profil ou dossier temporaire. PCI ACTIVE indique une présence, pas une exécution.
+Almeno due errori di avvio della stessa istanza PCIe in 90 giorni. A assente, B presente.|Al menos dos fallos de inicio de la misma instancia en 90 días. A ausente, B presente.|At least two start failures for one PCIe instance over 90 days. A absent, B present.|Au moins deux échecs de démarrage de la même instance sur 90 jours. A absente, B présente.
+Possibile programma di installazione o aggiornamento. Verificare la firma e il produttore.|Posible instalador o actualización. Verifique firma y fabricante.|Possible installer or update. Check signature and publisher.|Installation ou mise à jour possible. Vérifier signature et éditeur.
+Possibile guasto, incompatibilità o reinstallazione del driver.|Posible fallo, incompatibilidad o reinstalación.|Possible fault, incompatibility or driver reinstall.|Panne, incompatibilité ou réinstallation possible.
+File assente al controllo. Può essere una voce rimasta dopo una disinstallazione.|Archivo ausente. Posible resto de desinstalación.|File absent at scan time. Possible uninstall remnant.|Fichier absent. Entrée résiduelle possible après désinstallation.
+Il percorso corrispondeva a un processo attivo. L’impronta è del file su disco, non della memoria.|Ruta asociada a un proceso activo. Hash del archivo en disco, no de memoria.|Path matched a running process. Hash covers the on-disk file, not memory.|Chemin associé à un processus actif. Empreinte du fichier sur disque, pas de la mémoire.
+Eventi letti, associati a istanze PCIe ed errori. MAX indica copertura parziale. Lo storico può essere già stato sovrascritto.|Eventos leídos, asociados a PCIe y errores. MAX indica cobertura parcial. El historial puede haberse sobrescrito.|Events read, PCIe matches and errors. MAX means partial coverage. Some history may have rolled off.|Événements lus, correspondances PCIe et erreurs. MAX indique une couverture partielle. Historique potentiellement écrasé.
+Percorsi di processo distinti e letture non riuscite. Nessun PID trasmesso.|Rutas distintas y lecturas fallidas. No se envían PID.|Distinct process paths and failed reads. No PIDs sent.|Chemins distincts et lectures échouées. Aucun PID transmis.
+Privilegi effettivi dello scanner. Anche un amministratore può trovare registri assenti o protetti.|Permisos efectivos. Puede haber registros ausentes o protegidos incluso como administrador.|Effective privileges. Logs may be protected or missing even for administrators.|Droits effectifs. Des journaux peuvent manquer ou rester protégés même en administrateur.
+Installazione di un servizio con percorso SYS in un profilo utente o temporaneo. ImagePath indica che il percorso compare anche nel registro attuale.|Servicio instalado con ruta SYS temporal o de perfil. ImagePath indica una ruta aún registrada.|Service installed using a temporary or user-profile SYS path. ImagePath means the path is still registered.|Service installé via un chemin SYS temporaire ou de profil. ImagePath indique un chemin toujours enregistré.
+Possibile installazione legittima. L’evento non dimostra l’avvio del driver.|Posible instalación legítima. No prueba la ejecución del controlador.|Possible legitimate installation. The event does not establish driver execution.|Installation légitime possible. L’événement ne prouve pas le démarrage du pilote.
+Installazioni lette, percorsi SYS interpretabili ed errori negli ultimi 90 giorni.|Instalaciones, rutas SYS válidas y errores en 90 días.|Installations, readable SYS paths and errors over 90 days.|Installations, chemins SYS lisibles et erreurs sur 90 jours.
+Chiave Reader|Clave Reader|Reader key|Clé Reader
+Invia solo l’impronta al gestore del server per l’approvazione.|Envía solo la huella al administrador del servidor para su aprobación.|Send only the fingerprint to the server administrator for approval.|Envoyez uniquement l’empreinte au gestionnaire du serveur pour approbation.
+Impronta|Huella|Fingerprint|Empreinte
+Verifica chiave|Verificar clave|Verify key|Vérifier la clé
+Chiave attiva|Clave activa|Key active|Clé active
+Genera l’impronta nella Dashboard.|Genera la huella en el panel.|Generate your fingerprint on the dashboard.|Générez l’empreinte sur le tableau de bord.
+
+Preparazione|Preparación|Preparing|Préparation
+Analisi|Análisis|Scanning|Analyse
+Scansione completata|Análisis completado|Scan complete|Analyse terminée
+Riscontri confermati|Resultados confirmados|Confirmed findings|Résultats confirmés
+Attività sospetta|Actividad sospechosa|Suspicious activity|Activité suspecte
+Indizi da verificare|Indicios por verificar|Findings to review|Indices à vérifier
+Nessun riscontro rilevante|Sin resultados relevantes|No relevant findings|Aucun résultat pertinent
+Analisi incompleta|Análisis incompleto|Incomplete scan|Analyse incomplète
+Dettagli tecnici|Detalles técnicos|Technical details|Détails techniques
+Controlli incompleti|Verificaciones incompletas|Incomplete checks|Contrôles incomplets
+Nessuna segnalazione nei controlli completati.|Sin alertas en las comprobaciones realizadas.|No alerts in completed checks.|Aucune alerte lors des contrôles effectués.
+Mostra altri risultati|Mostrar más resultados|Show more findings|Afficher plus de résultats
+Cambio di periferica sullo stesso percorso PCIe|Cambio de dispositivo en la misma ruta PCIe|Device change on the same PCIe path|Changement de périphérique sur le même chemin PCIe
+Avvio della periferica fallito più volte|Varios fallos al iniciar el dispositivo|Repeated device startup failures|Échecs répétés du démarrage du périphérique
+Arresto imprevisto di Windows|Apagado inesperado de Windows|Unexpected Windows shutdown|Arrêt inattendu de Windows
+Corrispondenza del nome|Coincidencia de nombre|Name match|Correspondance du nom
+Errore di una periferica PCIe|Error de dispositivo PCIe|PCIe device error|Erreur de périphérique PCIe
+File firmware|Archivo de firmware|Firmware file|Fichier de micrologiciel
+Windows ha registrato due modelli diversi nella stessa posizione.|Windows registró dos modelos distintos en la misma posición.|Windows recorded two different models at the same location.|Windows a enregistré deux modèles différents au même emplacement.
+Almeno due errori di avvio in 90 giorni.|Al menos dos fallos de inicio en 90 días.|At least two startup failures in 90 days.|Au moins deux échecs de démarrage en 90 jours.
+Il sistema è ripartito dopo uno spegnimento anomalo.|El sistema se reinició tras un apagado anormal.|The system restarted after an abnormal shutdown.|Le système a redémarré après un arrêt anormal.
+Stringhe corrispondenti alla regola|Cadenas que coinciden con la regla|Strings matching rule|Chaînes correspondant à la règle
+Nome del file e chip dichiarato nell’intestazione.|Nombre de archivo y chip indicado en la cabecera.|File name and chip listed in the header.|Nom du fichier et puce déclarée dans l’en-tête.
+Fonti|Fuentes|Sources|Sources
+Confermato|Confirmado|Confirmed|Confirmé
+Sospetto|Sospechoso|Suspicious|Suspect
+
+Nessun risultato|Sin resultados|No results|Aucun résultat

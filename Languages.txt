@@ -1,0 +1,268 @@
+Diagnostica locale|Diagnóstico local|Local diagnostics
+SCANSIONI|ANÁLISIS|SCANS
+Sessione amministratore|Sesión de administrador|Administrator session
+Sessione standard|Sesión estándar|Standard session
+Guida e riservatezza|Guía y privacidad|Help and privacy
+Guida|Guía|Help
+Panoramica|Resumen|Overview
+Kernel e driver|Kernel y controladores|Kernel and drivers
+EFI e avvio|EFI y arranque|EFI and boot
+PCIe e DMA|PCIe y DMA|PCIe and DMA
+Mouse e USB|Ratón y USB|Mouse and USB
+Processo|Proceso|Process
+Scansione completa|Análisis completo|Full scan
+Controlla driver, avvio, PCIe e periferiche USB in una sola sessione. Il test mouse e i processi sono separati.|Revisa los controladores, el arranque, PCIe y USB. El ratón y los procesos se prueban por separado.|Check drivers, boot, PCIe and USB devices in one session. Mouse and process tests run separately.
+File dei driver attivi, firme, SHA-256, VBS e ultimi 100 eventi Code Integrity. Memoria kernel esclusa.|Archivos de controladores activos, firmas, SHA-256, VBS y los últimos 100 eventos de Code Integrity. Se excluye la memoria del kernel.|Active driver files, signatures, SHA-256, VBS and the latest 100 Code Integrity events. Excludes kernel memory.
+Tipo di firmware, Secure Boot, TPM, registro TCG e revoche. La memoria EFI runtime resta fuori dall’analisi.|Firmware, Secure Boot, TPM, registro TCG y revocaciones. Se excluye la memoria EFI en tiempo de ejecución.|Firmware type, Secure Boot, TPM, TCG log and revocations. Excludes EFI runtime memory.
+Dispositivi presenti, proprietà di remapping, errori WHEA e arresti DMA. Nessuna scrittura PCIe.|Dispositivos conectados, reasignación de DMA, errores WHEA y fallos de DMA. Sin escrituras en PCIe.|Connected devices, remapping properties, WHEA errors and DMA crashes. No PCIe writes.
+Inventario delle periferiche. Per misurare il movimento nella finestra usa il test di 10 secondi.|Inventario de dispositivos. Usa la prueba de 10 segundos para medir el movimiento dentro de la ventana.|Device inventory. Use the 10-second test to measure movement inside this window.
+Inserisci il PID indicato da Gestione attività. Verifica le firme e le impronte dei moduli su disco.|Escribe el PID del Administrador de tareas para comprobar las firmas y los hashes de los módulos en disco.|Enter the PID from Task Manager to verify signatures and hashes of module files on disk.
+Test mouse|Probar ratón|Mouse test
+Verifica PID|Verificar PID|Check PID
+Avvia scansione|Iniciar análisis|Start scan
+Prima di iniziare|Antes de empezar|Before you start
+Nessun servizio residente   /   Esportazione facoltativa|Sin servicio residente   /   Exportación opcional|No background service   /   Optional export
+Conferma il consenso con il giocatore|Confirma el consentimiento del jugador|Confirm the player’s consent
+Avvia solo con il proprietario presente. Nomi dei file e hardware saranno visibili.|Inicia el análisis con el propietario presente. Se mostrarán nombres de archivos y dispositivos.|Start only with the owner present. File names and hardware details will be visible.
+Leggi i limiti insieme ai risultati|Revisa los límites junto con los resultados|Review the limitations alongside the results
+Scegli cosa conservare|Elige qué guardar|Choose what to keep
+Salva HTML per la lettura o JSON per il confronto. Cambiando modalità perdi i risultati non salvati.|Guarda HTML para leer o JSON para comparar. Cambiar de modo descarta los resultados sin guardar.|Save HTML for reading or JSON for comparison. Switching modes discards unsaved results.
+Locale|Local|Local
+Verifica|Revisión|Review
+Report|Informe|Report
+Tutti|Todos|All
+Esaminare|Revisar|Review
+Limite|Límite|Limit
+Dato|Dato|Info
+Cerca|Buscar|Search
+Cerca nei risultati|Buscar en los resultados|Search results
+PID del processo|PID del proceso|Process ID
+Confronta|Comparar|Compare
+Scegli un JSON Veyra della stessa modalità|Elige un JSON de Veyra del mismo modo|Choose a Veyra JSON from the same mode
+Salva HTML|Guardar HTML|Save HTML
+Risultati|Resultados|Results
+Annulla|Cancelar|Cancel
+Inserisci un PID numerico positivo.|Introduce un PID numérico positivo.|Enter a positive numeric PID.
+Analisi in corso…|Analizando…|Scanning…
+Scansione annullata. Dati parziali scartati.|Análisis cancelado. Se han descartado los datos parciales.|Scan cancelled. Partial results discarded.
+Errore|Error|Error
+Sposta il mouse dentro la finestra|Mueve el ratón dentro de la ventana|Move the mouse inside the window
+movimenti|movimientos|movements
+Test locale di 10 secondi|Prueba local de 10 segundos|10-second local test
+eventi WPF|eventos WPF|WPF events
+unità logiche percorse. Valori aggregati, nessun dato esterno alla finestra.|unidades lógicas recorridas. Solo se agregan datos de la ventana.|logical units travelled. Aggregates only, collected inside the window.
+Portata|Alcance|Scope
+Non misura il polling USB né riconosce aimbot.|No mide la frecuencia de sondeo USB ni detecta aimbots.|Does not measure USB polling or detect aimbots.
+da esaminare|para revisar|to review
+limiti|límites|limits
+dati|datos|records
+Report salvato|Informe guardado|Report saved
+Usa un report JSON Veyra valido della stessa modalità, fino a 16 MB.|Usa un informe JSON válido de Veyra del mismo modo, de hasta 16 MB.|Choose a valid Veyra JSON report from the same mode, up to 16 MB.
+Controllo locale|Análisis local|Local scan
+In attesa di dati…|Esperando datos…|Waiting for data…
+Nessun risultato per questi filtri|No hay resultados con estos filtros|No matching results
+Confronto|Comparación|Comparison
+Dati WMI non disponibili|Datos WMI no disponibles|WMI data unavailable
+Controllo incompleto|Comprobación incompleta|Incomplete check
+Memoria kernel|Memoria del kernel|Kernel memory
+Analisi dei file su disco. Patch in RAM e driver nascosti non verificati.|Se analizan archivos en disco. No se verifican parches en RAM ni controladores ocultos.|Disk files only. In-memory patches and hidden drivers were not checked.
+Driver attivi|Controladores activos|Active drivers
+Protezione memoria|Protección de memoria|Memory protection
+Memoria EFI e flash SPI|Memoria EFI y flash SPI|EFI memory and SPI flash
+La mappa runtime e il contenuto del firmware non vengono acquisiti.|No se captura el mapa en tiempo de ejecución ni el contenido del firmware.|Runtime mapping and firmware contents are not captured.
+Dispositivi di sicurezza|Dispositivos de seguridad|Security devices
+Registro di avvio TCG|Registro de arranque TCG|TCG boot log
+Eventi Secure Boot|Eventos de Secure Boot|Secure Boot events
+Traffico DMA|Tráfico DMA|DMA traffic
+Inventario passivo. Nessuna prova attiva, verifica elettrica o attribuzione di traffico DMA.|Inventario pasivo. Sin pruebas activas, comprobaciones eléctricas ni atribución de tráfico DMA.|Passive inventory. No active tests, electrical checks or DMA traffic attribution.
+Dispositivi PCI|Dispositivos PCI|PCI devices
+Capacità DMA|Capacidades DMA|DMA capabilities
+Arresti 0xE6|Fallos 0xE6|0xE6 crashes
+Dispositivi USB|Dispositivos USB|USB devices
+Mouse|Ratón|Mouse
+Movimento|Movimiento|Movement
+Il test interattivo misura solo eventi nella finestra. Non identifica aimbot.|La prueba solo mide eventos dentro de la ventana. No identifica aimbots.|The test measures in-window events only. It does not identify aimbots.
+File dei moduli|Archivos de módulos|Module files
+Analisi dei file su disco del PID|Análisis de archivos en disco del PID|Disk files for PID
+Nessuna lettura dei contenuti della memoria.|No se lee el contenido de la memoria.|Memory contents are not read.
+Moduli del processo|Módulos del proceso|Process modules
+File locale non disponibile|Archivo local no disponible|Local file unavailable
+Firma di catalogo valida|Firma de catálogo válida|Valid catalog signature
+Firma incorporata valida|Firma integrada válida|Valid embedded signature
+Firma non confermata · incorporata o catalogo SHA-256|Firma sin confirmar · integrada o de catálogo SHA-256|Unconfirmed signature · embedded or SHA-256 catalog
+Firma da verificare|Firma pendiente de revisión|Signature needs review
+Verifica file incompleta|Verificación de archivo incompleta|Incomplete file verification
+Verifica driver|Verificando controlador|Checking driver
+Servizi driver attivi|Servicios de controlador activos|Active driver services
+rilevati da Service Control Manager|detectados por Service Control Manager|reported by Service Control Manager
+violazione IOMMU registrata|infracción de IOMMU registrada|IOMMU violation recorded
+errore DMA|error DMA|DMA error
+Errore hardware corretto|Error de hardware corregido|Corrected hardware error
+Possibile boot manager revocato|Posible gestor de arranque revocado|Potentially revoked boot manager
+Requisito WHQL non imposto in quell’avvio|No se exigió WHQL en ese arranque|WHQL was not enforced during that boot
+Verifica integrità da riesaminare|Revisar el evento de integridad|Review integrity event
+Evento di aggiornamento Secure Boot|Evento de actualización de Secure Boot|Secure Boot update event
+Ultimo|Último|Latest
+occorrenza|aparición|occurrence
+occorrenze|apariciones|occurrences
+Diagnostica DMA|Diagnóstico DMA|DMA diagnostics
+record recenti letti|registros recientes leídos|recent records read
+pertinenti. Eventi storici, nessuna attribuzione automatica.|relevantes. Eventos históricos sin atribución automática.|relevant. Historical events with no automatic attribution.
+SHA-256 diverso dal riferimento. Controllare anche aggiornamenti legittimi.|SHA-256 distinto de la referencia. Comprueba también las actualizaciones legítimas.|SHA-256 differs from the reference. Check for legitimate updates.
+Confronto file|Comparación de archivos|File comparison
+nomi univoci nel riferimento|nombres únicos en la referencia|unique names in the reference
+differenze|diferencias|differences
+senza riferimento. Il JSON locale non è autenticato.|sin referencia. El JSON local no está autenticado.|without reference. Local JSON is not authenticated.
+Inventario cambiato|Inventario modificado|Inventory changed
+prima|antes|previously
+ora|ahora|now
+Confronto periferiche|Comparación de dispositivos|Device comparison
+variazioni di nome, quantità o proprietà. Massimo 100 dettagli. Cambi di porta e aggiornamenti possono produrre differenze.|cambios de nombre, cantidad o propiedades. Hasta 100 detalles. Cambiar de puerto o actualizar puede causar diferencias.|changes in names, counts or properties. Up to 100 details. Port changes and updates can cause differences.
+Inventario mancante in una delle sessioni.|Falta el inventario en una de las sesiones.|Inventory missing in one session.
+Avvio del sistema|Arranque del sistema|System boot
+BIOS legacy|BIOS heredado|Legacy BIOS
+Sconosciuto|Desconocido|Unknown
+Firmware dichiarato|Firmware declarado|Reported firmware
+Assente|Ausente|Absent
+Attivo secondo Windows|Activado según Windows|Enabled according to Windows
+Disattivato secondo Windows · verificare la configurazione|Desactivado según Windows · revisar la configuración|Disabled according to Windows · check configuration
+Stato non esposto|Estado no disponible|Status unavailable
+Versione non disponibile|Versión no disponible|Version unavailable
+Registro TCG|Registro TCG|TCG log
+Non disponibile|No disponible|Unavailable
+eventi|eventos|events
+driver EFI|controladores EFI|EFI drivers
+record PCR7. Registro locale senza attestazione.|registros PCR7. Registro local sin atestación.|PCR7 records. Local log without attestation.
+Il firmware ha registrato DMA Protection Disabled|El firmware registró DMA Protection Disabled|Firmware reported DMA Protection Disabled
+Nessun marcatore di disattivazione trovato. Stato effettivo non deducibile.|No se encontró el indicador de desactivación. No permite determinar el estado real.|No disabled marker found. Actual protection state unknown.
+Integrità memoria|Integridad de memoria|Memory integrity
+Stato sconosciuto|Estado desconocido|Unknown status
+HVCI in esecuzione|HVCI en ejecución|HVCI running
+HVCI non in esecuzione|HVCI inactivo|HVCI not running
+In esecuzione|En ejecución|Running
+Non confermata in esecuzione|Ejecución sin confirmar|Running state unconfirmed
+Protezione DMA hardware|Protección DMA de hardware|Hardware DMA protection
+Disponibile · attivazione non verificata|Disponible · activación sin comprobar|Available · activation unverified
+Disponibilità non confermata|Disponibilidad sin confirmar|Availability unconfirmed
+TPM · dispositivo PnP|TPM · dispositivo PnP|TPM · PnP device
+Nessun problema PnP|Sin problemas PnP|No PnP issues
+Codice PnP|Código PnP|PnP code
+Stato PnP assente|Estado PnP ausente|PnP status missing
+Inventario|Inventario|Inventory
+dispositivi presenti|dispositivos presentes|devices present
+Driver compatibili con remapping|Controladores compatibles con reasignación|Drivers support remapping
+Almeno un driver ha escluso il remapping|Al menos un controlador excluyó la reasignación|At least one driver opted out of remapping
+Direttiva non specificata|Directiva no especificada|Directive unspecified
+Criteri DMA|Directivas DMA|DMA policies
+proprietà leggibili su|propiedades legibles de|readable properties out of
+dispositivi WMI · capacità dichiarata, non attività DMA.|dispositivos WMI · capacidad declarada, sin medir actividad DMA.|WMI devices · reported capability, no DMA activity measured.
+Input|Entrada|Input
+Assistenza|Ayuda|Help
+Esegui il controllo insieme al proprietario del PC. I dati restano in memoria finché cambi modalità o chiudi. Esporta prima di cambiare scansione.\n\nEsaminare = dato da contestualizzare, anche storico.\nLimite = area esclusa o verifica incompleta.\nDato = informazione raccolta, senza giudizio.\n\nConfronta usa un JSON della stessa modalità e confronta file omonimi e inventario hardware. Un aggiornamento può cambiare l’impronta.\n\nIl report può includere nomi di programmi, driver, hardware e orari. Nessun caricamento automatico. Non installa driver o servizi e non corregge il sistema. Verifica offline delle firme incorporate e dei cataloghi SHA-256 senza verifica di revoca.\n\nNessun risultato dimostra o esclude da solo un cheat.|Haz el análisis con el propietario del equipo. Exporta antes de cambiar de modo o cerrar la ventana.\n\nRevisar = dato que requiere contexto, posiblemente histórico.\nLímite = área excluida o comprobación incompleta.\nDato = observación sin valoración.\n\nComparar usa un JSON del mismo modo para cotejar archivos con el mismo nombre e inventario de hardware. Las actualizaciones pueden cambiar los hashes.\n\nEl informe puede contener nombres de programas, controladores, hardware y horarios. No se envía automáticamente. No se instalan servicios ni controladores. Se comprueban firmas y catálogos SHA-256 sin conexión y sin comprobar revocaciones.\n\nNingún resultado por sí solo demuestra ni descarta el uso de trampas.|Run the check with the PC owner. Export before switching modes or closing the window.\n\nReview = evidence that needs context, possibly historical.\nLimit = excluded area or incomplete check.\nInfo = an observation without a verdict.\n\nCompare uses a JSON report from the same mode to compare like-named files and hardware inventory. Updates may change file hashes.\n\nReports can contain application names, drivers, hardware details and timestamps. No automatic uploads. No drivers or services are installed. Embedded signatures and SHA-256 catalogs are checked offline without revocation checks.\n\nNo single result proves or rules out cheating.
+dispositivo presente|dispositivo presente|device present
+Inventario MOUSE|Inventario de ratones|Mouse inventory
+Inventario PCI|Inventario PCI|PCI inventory
+Inventario USB|Inventario USB|USB inventory
+Inventario TPM|Inventario TPM|TPM inventory
+Riepilogo|Resumen de sesión|Session summary
+Sessione unica|Sesión única|One session
+Nuova sessione|Nueva sesión|New session
+Avvia una nuova sessione? I risultati non esportati andranno persi.|¿Iniciar una nueva sesión? Se perderán los resultados sin exportar.|Start a new session? Unsaved results will be lost.
+Controlla driver, avvio, PCIe e dispositivi USB. Puoi aggiungere un processo e il test mouse di 10 secondi. Tutti i risultati confluiscono in un solo report.|Revisa controladores, arranque, PCIe y USB. Puedes añadir un proceso y una prueba de ratón de 10 segundos. Todo se guarda en un solo informe.|Check drivers, boot, PCIe and USB. Add a process and a 10-second mouse test if needed. All results go into one report.
+Scegli processo|Elegir proceso|Choose process
+Cerca per nome|Buscar por nombre|Search by name
+Nessun processo|Ningún proceso|No process
+Seleziona|Seleccionar|Select
+Aggiorna|Actualizar|Refresh
+App in primo piano e in background|Aplicaciones abiertas y en segundo plano|Open and background apps
+Saltato|Omitido|Skipped
+Non selezionato per questa sessione.|No seleccionado para esta sesión.|Not selected for this session.
+Seleziona una scheda per filtrare. I numeri indicano voci del report, non cheat.|Selecciona una tarjeta para filtrar. Las cifras indican registros, no trampas.|Select a card to filter. Counts refer to entries, not cheats.
+voci|registros|entries
+da verificare|por revisar|to review
+Non disponibile o terminato.|No disponible o finalizado.|Unavailable or closed.
+Tutte le aree|Todas las áreas|All areas
+Verifica dei file su disco. La memoria del processo è esclusa.|Comprobación de archivos en disco. Se excluye la memoria del proceso.|Disk files checked. Process memory excluded.
+Un solo report per la sessione|Un informe por sesión|One report per session
+Esporta HTML per la lettura o JSON per il confronto. Tutti i risultati sono inclusi anche con filtri attivi.|Exporta HTML para leer o JSON para comparar. Se incluyen todos los resultados aunque haya filtros activos.|Export HTML for reading or JSON for comparison. All results are included even when filters are active.
+Salta test|Omitir prueba|Skip test
+Nessun movimento rilevato|No se detectó movimiento|No movement detected
+Confronta solo gli stessi programmi e controlla i limiti prima di interpretare i dati.|Compara solo los mismos programas y revisa los límites antes de interpretar los datos.|Compare only matching programs and review limitations before interpreting results.
+Scegli processo o lascia vuoto. Il test mouse si svolge alla fine. Le voci saltate restano nel riepilogo.|Elige un proceso o deja el campo vacío. La prueba de ratón se realiza al final. Las omisiones se indican en el resumen.|Select a process or leave it empty. The mouse test runs last. Skipped checks appear in the summary.
+saltati|omitidos|skipped
+Test saltato|Prueba omitida|Test skipped
+Test eseguito|Prueba realizada|Test complete
+Non incluso|No incluido|Not included
+Driver e kernel|Controladores|Kernel and drivers
+Scegli un processo per nome, se serve, e attiva il test mouse se desiderato. Avvia la scansione e attendi il riepilogo.\n\nPuoi saltare il test mouse senza perdere gli altri risultati. Le schede filtrano l’elenco. Le esportazioni includono tutte le voci. Confronta report dello stesso PC.\n\nI report possono contenere nomi di programmi, hardware e orari. Nessun invio automatico. I risultati richiedono riscontri e non provano né escludono l’uso di cheat.|Elige un proceso por nombre y, si quieres, activa la prueba de ratón. Después de iniciar el análisis, mantén la ventana abierta hasta el resumen.\n\nPuedes omitir el test de ratón sin perder los demás resultados. Las tarjetas filtran la lista. Las exportaciones incluyen todos los datos. Compara informes del mismo equipo.\n\nLos informes pueden mostrar programas, hardware y horarios. No se envían automáticamente. Los resultados requieren contexto y no demuestran ni descartan trampas.|Choose a process by name and optionally enable the mouse test. Keep the window open until the session summary appears.\n\nYou can skip the mouse test without losing other checks. Cards filter the list. Exports include all results. Compare reports from the same PC.\n\nReports may contain program names, hardware and timestamps. No automatic uploads. Findings require context and cannot establish or rule out cheating.
+Archivio indicatori|Base de indicadores|Indicator database
+impronte|huellas|hashes
+file confrontati|archivos comparados|files compared
+riscontri|coincidencias|matches
+Corrispondenza SHA-256 esatta|Coincidencia SHA-256 exacta|Exact SHA-256 match
+Driver classificato come malevolo|Controlador clasificado como malicioso|Driver classified as malicious
+Cheat manomesso · NerestPC|Trampa manipulada · NerestPC|Backdoored cheat · NerestPC
+Cheat manomesso · Elysium|Trampa manipulada · Elysium|Backdoored cheat · Elysium
+Downloader iniziale|Descargador inicial|First-stage downloader
+Bot Blitz|Bot Blitz|Blitz bot
+Versione precedente di Blitz|Versión anterior de Blitz|Earlier Blitz version
+XMRig · uso anche legittimo|XMRig · también tiene usos legítimos|XMRig · also has legitimate uses
+Driver classificati come malevoli. Sono esclusi quelli segnalati soltanto come vulnerabili.|Controladores clasificados como maliciosos. Se excluyen los marcados solo como vulnerables.|Drivers classified as malicious. Drivers listed only as vulnerable are excluded.
+Campagna Blitz. 56 cheat manomessi e 22 file associati alla campagna, incluso XMRig.|Campaña Blitz. 56 trampas manipuladas y 22 archivos asociados, incluido XMRig.|Blitz campaign. 56 backdoored cheats and 22 associated files including XMRig.
+Solo file con SHA-256 calcolato. Un riscontro identifica il file, non dimostra l’uso di cheat. Zero riscontri non esclude altre minacce.|Solo archivos con SHA-256 calculado. Una coincidencia identifica el archivo, sin demostrar el uso de trampas. Cero coincidencias no descarta otras amenazas.|Only files with a computed SHA-256 are checked. A match identifies a file and does not prove cheating. Zero matches cannot rule out other threats.
+Il confronto è locale. Le fonti sono nella guida e nei report.|La comparación es local. Las fuentes figuran en la guía y los informes.|Comparison runs locally. Sources are listed in the guide and reports.
+Nessun file confrontato|Ningún archivo comparado|No files compared
+Riscontri IOC|Coincidencias IOC|IOC matches
+File|Archivos|Files
+File scelti|Archivos elegidos|Selected files
+Scegli file|Elegir archivos|Choose files
+Importa SHA-256|Importar SHA-256|Import SHA-256
+Azzera|Restablecer|Reset
+Lista locale|Lista local|Local list
+Fonte non verificata|Fuente sin verificar|Unverified source
+Solo impronta SHA-256|Solo huella SHA-256|SHA-256 only
+File non leggibile o oltre 512 MiB|Archivo ilegible o de más de 512 MiB|Unreadable file or larger than 512 MiB
+file non verificati|archivos sin verificar|files not checked
+Seleziona fino a 100 file locali. Viene calcolata solo la loro impronta.|Elige hasta 100 archivos locales. Solo se calcula su huella.|Choose up to 100 local files. Only their hashes are computed.
+Usa un TXT locale con un nuovo SHA-256 per riga. Massimo 100.000 impronte e 8 MB.|Usa un TXT local con un SHA-256 nuevo por línea. Máximo 100.000 huellas y 8 MB.|Use a local TXT with one new SHA-256 per line. Limit 100,000 hashes and 8 MB.
+Il contenuto degli archivi non viene estratto.|No se extrae el contenido de los archivos comprimidos.|Archives are not unpacked.
+Impronta e controllo FiveM|Huella y revisión de FiveM|Hash and FiveM check
+Origine non verificata|Origen sin verificar|Origin unverified
+Indizio nominale, identità non verificata|Indicio por nombre, identidad sin verificar|Name-based lead, identity unverified
+Metadati non leggibili|Metadatos ilegibles|Unreadable metadata
+Campioni Triage|Muestras Triage|Triage samples
+Indizi nominali|Indicios por nombre|Name-based leads
+Regole locali|Reglas locales|Local rules
+Regole FiveM|Reglas FiveM|FiveM rules
+Lista non valida. Usa il formato ID|Lista no válida. Usa el formato ID|Invalid list. Use the format ID
+Controlla fino a 100 file locali per impronta, nome e metadati.|Verifica hasta 100 archivos locales por huella, nombre y metadatos.|Check up to 100 local files by hash, name and metadata.
+Scegli file o processo per i controlli nominali FiveM.|Elige archivos o un proceso para comprobar nombres en FiveM.|Select files or a process for FiveM name checks.
+File per nome|Archivos por nombre|Files checked by name
+Importa regole|Importar reglas|Import rules
+Verifica FiveM|Verificación FiveM|FiveM review
+Verifica driver, avvio e periferiche. Per includere FiveM scegli la cartella del gioco o un processo.|Revisa los controladores, el arranque y los dispositivos. Para incluir FiveM, elige una carpeta del juego o un proceso.|Check drivers, boot and devices. Add a game folder or process to include FiveM.
+Cartella di gioco|Carpeta del juego|Game folder
+Riferimento|Referencia|Baseline
+Eccezioni locali|Excepciones locales|Local exceptions
+Eccezione locale, esito conservato|Excepción local, resultado conservado|Local exception, finding retained
+Opzioni|Opciones|Options
+CSV server|CSV del servidor|Server CSV
+YARA-X analizza solo i file scelti. Il CSV collega eventi per SHA-256. Usa riferimenti della stessa installazione.|YARA-X analiza solo los archivos seleccionados. El CSV vincula eventos por SHA-256. Usa referencias de la misma instalación.|YARA-X scans selected files only. CSV events are linked by SHA-256. Use a baseline from the same installation.
+Modificato|Modificado|Changed
+Invariato|Sin cambios|Unchanged
+Nuovo|Nuevo|New
+Non osservato|No observado|Not observed
+Confronto gioco|Comparación del juego|Game comparison
+Riferimento non disponibile|Referencia no disponible|Baseline unavailable
+Riferimento ambiguo|Referencia ambigua|Ambiguous baseline
+Verificare gli aggiornamenti|Verificar actualizaciones|Check for updates
+File non letto|Archivo sin leer|Unread file
+Inventario di gioco|Inventario del juego|Game inventory
+percorsi non letti|rutas sin leer|paths not read
+Limite inventario|Límite del inventario|Inventory limit
+Eventi collegati|Eventos vinculados|Linked events
+Nessuna regola corrispondente|Ninguna regla coincide|No matching rule
+XML oltre limite|XML supera el límite|XML over limit
+XML non verificato|XML sin verificar|XML not verified
+Solo archivio esterno|Solo archivo externo|Outer archive only
+Componente yr.exe assente|Falta yr.exe|Missing yr.exe

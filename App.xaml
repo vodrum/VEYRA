@@ -1,0 +1,87 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Veyra   /   Diagnostica locale" Width="1260" Height="830" MinWidth="960" MinHeight="650" WindowStartupLocation="CenterScreen" Background="#080D14" Foreground="#F6F7FB" FontFamily="Segoe UI" FontSize="14" TextOptions.TextFormattingMode="Display">
+<Window.Resources>
+ <Color x:Key="Tint">#43E6FA</Color>
+ <SolidColorBrush x:Key="Accent" Color="{StaticResource Tint}"/>
+ <SolidColorBrush x:Key="AccentMuted" Color="{StaticResource Tint}" Opacity="0.35"/>
+ <SolidColorBrush x:Key="Active" Color="{StaticResource Tint}" Opacity="0.12"/>
+ <Style TargetType="Button">
+  <Setter Property="Background" Value="#192C3C"/><Setter Property="Foreground" Value="#EDF2FD"/><Setter Property="Cursor" Value="Hand"/><Setter Property="Padding" Value="16,10"/><Setter Property="FontWeight" Value="SemiBold"/>
+  <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button"><Border x:Name="b" CornerRadius="10" Background="{TemplateBinding Background}" Padding="{TemplateBinding Padding}"><ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="Center"/></Border><ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Trigger.EnterActions><BeginStoryboard><Storyboard><DoubleAnimation Storyboard.TargetName="b" Storyboard.TargetProperty="Opacity" From="1" To=".80" Duration="0:0:0.13" FillBehavior="Stop"/></Storyboard></BeginStoryboard></Trigger.EnterActions><Trigger.ExitActions><BeginStoryboard><Storyboard><DoubleAnimation Storyboard.TargetName="b" Storyboard.TargetProperty="Opacity" From=".80" To="1" Duration="0:0:0.16" FillBehavior="Stop"/></Storyboard></BeginStoryboard></Trigger.ExitActions><Setter TargetName="b" Property="Opacity" Value=".8"/></Trigger><Trigger Property="IsPressed" Value="True"><Setter TargetName="b" Property="Opacity" Value=".55"/></Trigger><Trigger Property="IsEnabled" Value="False"><Setter TargetName="b" Property="Opacity" Value=".4"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter>
+ </Style>
+ <Style TargetType="TextBox"><Setter Property="Foreground" Value="White"/><Setter Property="CaretBrush" Value="White"/><Setter Property="Background" Value="#171C26"/><Setter Property="BorderBrush" Value="#303646"/><Setter Property="Padding" Value="9,6"/><Setter Property="VerticalContentAlignment" Value="Center"/></Style>
+ <Style x:Key="cap" TargetType="TextBlock"><Setter Property="FontSize" Value="12"/><Setter Property="FontWeight" Value="SemiBold"/><Setter Property="Foreground" Value="#A1ACC2"/></Style>
+</Window.Resources>
+<Grid Background="#060C15">
+<Grid.ColumnDefinitions><ColumnDefinition Width="240"/><ColumnDefinition/></Grid.ColumnDefinitions>
+<Border BorderBrush="#193242" BorderThickness="0,0,1,0">
+<Border.Background><RadialGradientBrush Center=".5,.29" GradientOrigin=".5,.29" RadiusY=".55" RadiusX="1.5"><GradientStop Color="#134355"/><GradientStop Color="#0A1824" Offset=".62"/><GradientStop Color="#09121E" Offset="1"/></RadialGradientBrush></Border.Background>
+<Grid ClipToBounds="True">
+<Canvas Width="240" Height="280" VerticalAlignment="Center" IsHitTestVisible="False"><Canvas.RenderTransform><RotateTransform x:Name="turn" CenterX="120" CenterY="140"/></Canvas.RenderTransform>
+<Rectangle Width="290" Height="290" Canvas.Left="-25" Canvas.Top="-5" Stroke="#2CCBE0" Opacity=".12" RadiusX="42" RadiusY="42" RenderTransformOrigin=".5,.5"><Rectangle.RenderTransform><RotateTransform Angle="45"/></Rectangle.RenderTransform></Rectangle>
+<Rectangle Width="301" Height="301" Canvas.Left="-30.5" Canvas.Top="-10.5" Stroke="#2CCBE0" Opacity=".12" RadiusX="42" RadiusY="42" RenderTransformOrigin=".5,.5"><Rectangle.RenderTransform><RotateTransform Angle="48"/></Rectangle.RenderTransform></Rectangle>
+<Rectangle Width="312" Height="312" Canvas.Left="-36" Canvas.Top="-16" Stroke="#2CCBE0" Opacity=".12" RadiusX="42" RadiusY="42" RenderTransformOrigin=".5,.5"><Rectangle.RenderTransform><RotateTransform Angle="51"/></Rectangle.RenderTransform></Rectangle>
+<Rectangle Width="323" Height="323" Canvas.Left="-41.5" Canvas.Top="-21.5" Stroke="#2CCBE0" Opacity=".12" RadiusX="42" RadiusY="42" RenderTransformOrigin=".5,.5"><Rectangle.RenderTransform><RotateTransform Angle="54"/></Rectangle.RenderTransform></Rectangle>
+<Rectangle Width="334" Height="334" Canvas.Left="-47" Canvas.Top="-27" Stroke="#2CCBE0" Opacity=".12" RadiusX="42" RadiusY="42" RenderTransformOrigin=".5,.5"><Rectangle.RenderTransform><RotateTransform Angle="57"/></Rectangle.RenderTransform></Rectangle>
+<Rectangle Width="345" Height="345" Canvas.Left="-52.5" Canvas.Top="-32.5" Stroke="#2CCBE0" Opacity=".12" RadiusX="42" RadiusY="42" RenderTransformOrigin=".5,.5"><Rectangle.RenderTransform><RotateTransform Angle="60"/></Rectangle.RenderTransform></Rectangle>
+<Rectangle Width="356" Height="356" Canvas.Left="-58" Canvas.Top="-38" Stroke="#2CCBE0" Opacity=".12" RadiusX="42" RadiusY="42" RenderTransformOrigin=".5,.5"><Rectangle.RenderTransform><RotateTransform Angle="63"/></Rectangle.RenderTransform></Rectangle>
+<Rectangle Width="367" Height="367" Canvas.Left="-63.5" Canvas.Top="-43.5" Stroke="#2CCBE0" Opacity=".12" RadiusX="42" RadiusY="42" RenderTransformOrigin=".5,.5"><Rectangle.RenderTransform><RotateTransform Angle="66"/></Rectangle.RenderTransform></Rectangle>
+<Rectangle Width="378" Height="378" Canvas.Left="-69" Canvas.Top="-49" Stroke="#2CCBE0" Opacity=".12" RadiusX="42" RadiusY="42" RenderTransformOrigin=".5,.5"><Rectangle.RenderTransform><RotateTransform Angle="69"/></Rectangle.RenderTransform></Rectangle>
+<Rectangle Width="389" Height="389" Canvas.Left="-74.5" Canvas.Top="-54.5" Stroke="#2CCBE0" Opacity=".12" RadiusX="42" RadiusY="42" RenderTransformOrigin=".5,.5"><Rectangle.RenderTransform><RotateTransform Angle="72"/></Rectangle.RenderTransform></Rectangle>
+<Rectangle Width="400" Height="400" Canvas.Left="-80" Canvas.Top="-60" Stroke="#2CCBE0" Opacity=".12" RadiusX="42" RadiusY="42" RenderTransformOrigin=".5,.5"><Rectangle.RenderTransform><RotateTransform Angle="75"/></Rectangle.RenderTransform></Rectangle>
+</Canvas>
+<Border x:Name="identity" VerticalAlignment="Top" Margin="0,28,0,0"/>
+<StackPanel VerticalAlignment="Bottom" Margin="8,0,8,32">
+<TextBlock x:Name="os" HorizontalAlignment="Center" FontFamily="Consolas" Foreground="#99B6CA" FontSize="11" Margin="0,0,0,15"/>
+<Border HorizontalAlignment="Center" Padding="4" Background="#050F18" CornerRadius="10"><StackPanel x:Name="languages" Orientation="Horizontal"/></Border>
+</StackPanel>
+</Grid></Border>
+<Grid Grid.Column="1">
+<Grid x:Name="pane" Margin="28,25,28,20"><Grid.RowDefinitions><RowDefinition Height="268"/><RowDefinition Height="66"/><RowDefinition/><RowDefinition Height="62"/></Grid.RowDefinitions>
+<Border x:Name="intro" CornerRadius="19" Padding="25,18" BorderThickness="1" BorderBrush="#23495C">
+<Border.Background><LinearGradientBrush StartPoint="0,0" EndPoint="1,1"><GradientStop Color="#102637"/><GradientStop Color="#0C1929" Offset=".65"/><GradientStop Color="#0D2738" Offset="1"/></LinearGradientBrush></Border.Background>
+<Grid>
+<Grid.RowDefinitions><RowDefinition Height="23"/><RowDefinition Height="50"/><RowDefinition Height="48"/><RowDefinition Height="55"/><RowDefinition Height="10"/><RowDefinition/></Grid.RowDefinitions>
+<TextBlock x:Name="tag" FontSize="13" FontFamily="Consolas" Foreground="{StaticResource Accent}"/>
+<Viewbox Grid.Row="1" HorizontalAlignment="Left" StretchDirection="DownOnly"><TextBlock x:Name="heading" FontSize="34" FontWeight="Bold"/></Viewbox>
+<TextBlock Grid.Row="2" x:Name="desc" Foreground="#B4CBDA" TextWrapping="Wrap" FontSize="14" VerticalAlignment="Center"/>
+<DockPanel Grid.Row="3" Margin="0,2">
+<Button x:Name="again" DockPanel.Dock="Right" Margin="10,0,0,0"/>
+<Button x:Name="start" DockPanel.Dock="Right" MinWidth="190" Background="{StaticResource Accent}" Foreground="#041621" FontSize="16" IsDefault="True"/>
+<Grid Margin="0,0,12,0">
+<PasswordBox x:Name="invite" Padding="14,9" VerticalContentAlignment="Center" Background="#07111C" Foreground="#C3F7FF" BorderBrush="#285265" CaretBrush="White"/>
+<TextBlock x:Name="inviteLabel" Margin="16,0" VerticalAlignment="Center" Foreground="#9CBBCA" IsHitTestVisible="False"/>
+</Grid></DockPanel>
+<Viewbox Grid.Row="5" HorizontalAlignment="Left" StretchDirection="DownOnly"><StackPanel Orientation="Horizontal">
+<TextBlock x:Name="autoBadge" VerticalAlignment="Center" FontWeight="SemiBold" Foreground="#54E3EE"/>
+<CheckBox x:Name="mouse" VerticalAlignment="Center" VerticalContentAlignment="Center" Margin="12,0,0,0" Foreground="#CEDEEB"/>
+</StackPanel></Viewbox>
+</Grid></Border>
+ <Grid x:Name="summary" Visibility="Collapsed">
+  <Grid.RowDefinitions><RowDefinition Height="55"/><RowDefinition Height="57"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+  <DockPanel LastChildFill="False"><TextBlock x:Name="recap" FontSize="26" FontWeight="SemiBold" VerticalAlignment="Center"/><TextBlock x:Name="stamp" Margin="16,6,0,0" VerticalAlignment="Center" Foreground="#AFBCD3" FontSize="13"/>
+  <Button x:Name="restart" DockPanel.Dock="Right" VerticalAlignment="Center" Background="{StaticResource Accent}" Foreground="#0D141F"/></DockPanel>
+  <Viewbox Grid.Row="1" StretchDirection="DownOnly" HorizontalAlignment="Left"><StackPanel x:Name="counts" Orientation="Horizontal" VerticalAlignment="Center"/></Viewbox>
+  <UniformGrid Grid.Row="2" Columns="7" Rows="1" x:Name="areas" Margin="-4,7,-4,0"/>
+ </Grid>
+ <DockPanel Grid.Row="1" VerticalAlignment="Center" LastChildFill="False">
+ <TextBlock x:Name="title" Text="Prima di iniziare" FontSize="19" FontWeight="SemiBold" VerticalAlignment="Center"/>
+ <StackPanel x:Name="tools" Orientation="Horizontal" DockPanel.Dock="Right"><TextBlock x:Name="rights" VerticalAlignment="Center" Margin="0,0,18,0" Style="{StaticResource cap}"/><Button x:Name="db" Margin="0,0,9,0"/><Button x:Name="help"/></StackPanel>
+ <StackPanel x:Name="filters" Orientation="Horizontal" DockPanel.Dock="Right"><Button x:Name="filter" Padding="11,7" Content="Tutti"/><TextBlock x:Name="find" VerticalAlignment="Center" Margin="13,0,7,0" Style="{StaticResource cap}"/><TextBox x:Name="search" Width="130" ToolTip="Cerca nei risultati"/></StackPanel>
+ </DockPanel>
+ <Border Grid.Row="2" Background="#0C1724" CornerRadius="10" BorderBrush="#1D3748" BorderThickness="1" Padding="5">
+ <Grid>
+ <StackPanel x:Name="working" Visibility="Collapsed" VerticalAlignment="Center" HorizontalAlignment="Center" Width="430">
+ <TextBlock x:Name="percent" FontSize="46" FontWeight="SemiBold" HorizontalAlignment="Center" Foreground="{StaticResource Accent}" Margin="0,0,0,5"/><TextBlock x:Name="progressText" TextAlignment="Center" TextWrapping="Wrap" FontSize="16" Margin="0,0,0,18"/>
+ <TextBlock x:Name="clock" HorizontalAlignment="Center" Margin="0,0,0,10"/><ProgressBar Height="9" x:Name="progress" BorderThickness="0" Background="#283243" Foreground="{StaticResource Accent}"/>
+ </StackPanel>
+
+ <ListBox x:Name="rows" Background="Transparent" BorderThickness="0" HorizontalContentAlignment="Stretch" ScrollViewer.HorizontalScrollBarVisibility="Disabled" VirtualizingPanel.VirtualizationMode="Recycling">
+ <ListBox.ItemContainerStyle><Style TargetType="ListBoxItem"><Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ListBoxItem"><Border x:Name="tile" BorderThickness="0,0,0,1" BorderBrush="#252C37" Padding="16,14" Background="Transparent"><ContentPresenter/></Border><ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="tile" Property="Background" Value="#1C2330"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter></Style></ListBox.ItemContainerStyle>
+ <ListBox.ItemTemplate><DataTemplate><DockPanel><TextBlock Text="{Binding Status}" Foreground="{Binding Ink}" DockPanel.Dock="Right" FontWeight="SemiBold" FontSize="13" VerticalAlignment="Top" Margin="15,3,0,0"/><StackPanel><TextBlock Text="{Binding Title}" FontWeight="SemiBold" Foreground="#F3F4FC" TextWrapping="Wrap" FontSize="15"/><TextBlock Text="{Binding Body}" Margin="0,4,0,0" Foreground="#A6BED0" TextWrapping="Wrap" FontSize="13"/></StackPanel></DockPanel></DataTemplate></ListBox.ItemTemplate>
+ </ListBox></Grid></Border>
+ <DockPanel Grid.Row="3" Margin="0,14,0,0"><StackPanel DockPanel.Dock="Right" Orientation="Horizontal" x:Name="exports"><Button Content="Confronta" x:Name="compare" ToolTip="Scegli un JSON VEYRA della stessa modalità"/><Button Content="JSON" x:Name="json" Margin="8,0"/><Button Content="Salva HTML" x:Name="html" Background="#E6EAF4" Foreground="#131723"/></StackPanel>
+ <StackPanel x:Name="optional" Orientation="Horizontal" DockPanel.Dock="Left"><Button x:Name="advanced" Margin="0,0,8,0" Background="#27394B"/><Button x:Name="clear" Margin="0,0,12,0"/></StackPanel>
+ <TextBlock x:Name="foot" VerticalAlignment="Center" Foreground="#A6B4C9" TextWrapping="Wrap" FontSize="13" Margin="0,0,6,0"/></DockPanel>
+ </Grid></Grid>
+</Grid>
+</Window>

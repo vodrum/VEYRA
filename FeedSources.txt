@@ -1,0 +1,12 @@
+lol|https://github.com/magicsword-io/LOLDrivers/blob/main/detections/hashes/samples_malicious.sha256|688eb78ece8fc8040bc9e8af8ddc4927ef61e03e
+vuln|https://github.com/magicsword-io/LOLDrivers/blob/main/detections/hashes/samples_vulnerable.sha256|94ea683a075ed7107993719f6344d1be0f673103
+dfl|https://github.com/torvalds/linux/blob/master/drivers/fpga/dfl-pci.c|2e9046175c75e09e03aba66d0f18ca909cf19fff
+vendors|https://github.com/torvalds/linux/blob/master/include/linux/pci_ids.h|0d02251843e3c29d660d5ca52dbfa2c07a6b6b0e
+litecfg|https://github.com/enjoy-digital/litepcie/blob/master/litepcie/software/kernel/config.h|75c85c7e045f25254713c24cc707cdd78c88fc01
+litek|https://github.com/enjoy-digital/litepcie/blob/master/litepcie/software/kernel/main.c|8c78804553abc586238d76d18f33635afc64b2a8
+xdma|https://github.com/Xilinx/dma_ip_drivers/blob/master/XDMA/linux-kernel/xdma/xdma_mod.c|612a62a4c6ddd00d9d903a1bea8ace21f16aa24b
+qdma|https://github.com/Xilinx/dma_ip_drivers/blob/master/QDMA/linux-kernel/driver/src/pci_ids.h|fe5549b6b878f73f1e865c4051f97b78c030a6db
+xrt|https://github.com/Xilinx/XRT/blob/master/src/runtime_src/core/pcie/driver/linux/xocl/devices.h|cf950264477ee2f46158fbc037c7eff97f2f92d1
+real|https://github.com/D3compiler/fivem-custom-detections/blob/7d150243b5eec153ef255619933813d10374fc58/real7lab/strings.json|cbe7dbf51d9252f61008c9ca807785236acc0b1c
+hydro|https://github.com/D3compiler/fivem-custom-detections/blob/7d150243b5eec153ef255619933813d10374fc58/hydro-v4/strings.json|85ce5e13fea33483186db0b60163f9d016c8626c
+reversal|https://github.com/D3compiler/cheatprevention-reversal/blob/main/strings.json|279c8b3c159a5955723a76388b583e911eef117a

@@ -70,6 +70,18 @@ The client-side workflow is preserved in [Cloud.cs](Cloud.cs), [Reader.cs](Reade
 
 Local reports use a separate `VEYRA-` identifier and stay on the PC. No server, credentials or deployment configuration are included.
 
+### VPS deployment and encryption
+
+The project includes the client-side groundwork for a self-hosted backend on a VPS. The Scanner prepares a versioned upload. The Reader includes RSA/SHA-256 request signing with a non-exportable Windows CNG key. Signatures authenticate requests when verified by the server. They do not encrypt report contents.
+
+The intended deployment uses three layers:
+
+- **In transit** - A reverse proxy terminates HTTPS with a trusted TLS certificate and automatic renewal. The API listens on a private interface.
+- **At rest** - The backend encrypts stored reports and backups. Encryption keys stay on the server, separate from the database, client binaries and source repository.
+- **Access control** - The API verifies signed Reader requests, enforces organization and role boundaries, limits lookup attempts and logs access. Expired reports are removed according to a retention policy.
+
+This is the deployment design. The public build runs locally with the transport disabled. It does not provision a VPS, activate server-side encryption or encrypt local JSON and PDF exports.
+
 ## Project layout
 
 - `Automatic.cs`, `DiskScan.cs`, `FiveM.cs` and the YARA files cover file selection and matching.

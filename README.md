@@ -48,6 +48,15 @@ For eligible DLLs, the scanner examines file contents with YARA-X and checks who
 
 A file match identifies an artifact. Execution evidence is listed separately. PCIe and display records describe what Windows observed. VEYRA does not capture raw DMA traffic or directly identify a transparent video fuser.
 
+### DMA communication (experimental design)
+
+Branch **05B** in the [4K architecture map](https://raw.githubusercontent.com/vodrum/VEYRA/main/screenshots/veyra-architecture-4k.png) outlines a proposed two-PC test. The public Scanner reads local Windows device records. It does not directly access a DMA device or contact a second PC.
+
+1. **Device identification** — Identify candidate DMA devices using PCIe identifiers, drivers and slot history.
+2. **PCIe event correlation** — Match device changes with timestamped Windows events.
+3. **Second PC communication** — Test whether a candidate device can establish a link with an explicitly authorized second PC in a controlled environment.
+4. **Cross-device analysis** — Compare timestamps from both PCs and flag discrepancies for manual review.
+
 ## Reader
 
 - Review grouped findings in priority order and expand the supporting evidence.

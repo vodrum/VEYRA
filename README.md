@@ -10,6 +10,14 @@
 
 This edition builds both interfaces into one local executable, `VEYRA.exe`. The original two-app design separates the player-facing Scanner from the staff-only Reader.
 
+## System architecture
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/vodrum/VEYRA/main/screenshots/veyra-architecture-4k.png"><img src="screenshots/veyra-architecture-4k.png" alt="VEYRA architecture by vodrum, from staff invitation through Windows scanning and evidence matching to the proposed VPS and report review" width="560"></a>
+</p>
+
+<p align="center"><a href="https://raw.githubusercontent.com/vodrum/VEYRA/main/screenshots/veyra-architecture-4k.png">Open the full 4K map (2160 × 3840)</a></p>
+
 ## Interface gallery
 
 | Current Scanner | Earlier Scanner |
